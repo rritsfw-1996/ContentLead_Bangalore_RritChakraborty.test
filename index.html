@@ -1771,9 +1771,9 @@ header.open{min-height:calc(100vh - 60px)}
 =========================================================== */
 const LINKS = {
   doc:   "https://docs.google.com/document/d/1FpfDgQ4ZM4Mlpp_QFHdeCCtlrfWLbezIXn-SYYkBRq0/edit?usp=sharing",
-  drive: ""
+  drive: "https://drive.google.com/drive/folders/1t6rlaclE_h116f6OVt7Fgkc-zgCUDlWs?usp=sharing"
 };
-const VIDEOS = ["videos/1.mp4", "videos/2.mp4", "videos/3.mp4"];
+const VIDEOS = ["", "", ""];
 /* PHOTOS: paste an Instagram post link (copy link in the app) to show the official embed. Leave "" to hide the slot. */
 const PHOTOS = {
   buco:   "",   // a BuCo. post, e.g. https://www.instagram.com/p/XXXX/
@@ -2014,7 +2014,7 @@ $$(".quiz").forEach(q=>{
 /* videos */
 $$("[data-video-slot]").forEach(slot=>{
   const src = VIDEOS[+slot.dataset.videoSlot];
-  if (!src){ slot.innerHTML = `<div class="empty"><span class="rec"><i></i>Recording</span><span class="hand">Video loading.</span></div>`; return; }
+  if (!src){ slot.innerHTML = `<div class="empty"><span class="rec">On Google Drive</span><span class="hand">Watch it on Google Drive, using the Videos link at the top of the page.</span></div>`; return; }
   const drive = src.match(/drive\.google\.com\/file\/d\/([^/]+)/);
   slot.innerHTML = drive
     ? `<iframe src="https://drive.google.com/file/d/${drive[1]}/preview" allow="autoplay; fullscreen" allowfullscreen title="Video"></iframe>`
