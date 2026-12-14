@@ -1,0 +1,2242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0eaf79">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rrit Chakraborty, for Dineout Mag Bengaluru</title>
+<meta name="description" content="Assignment answers for Content Lead, Bengaluru: a reel script, a creator, script notes and three videos.">
+<style>
+@font-face{font-family:"Fraunces";font-weight:400;font-display:swap;src:url(fonts/fraunces-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:600;font-display:swap;src:url(fonts/fraunces-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:600;font-style:italic;font-display:swap;src:url(fonts/fraunces-latin-600-italic.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/fraunces-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:500;font-display:swap;src:url(fonts/caveat-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:700;font-display:swap;src:url(fonts/caveat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:400;font-display:swap;src:url(fonts/dm-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/dm-sans-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:500;font-display:swap;src:url(fonts/dm-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:700;font-display:swap;src:url(fonts/dm-sans-latin-700-normal.woff2) format("woff2")}
+
+/* ------------------------------------------------------------
+   Tokens. White page, black type. Three inks on top:
+   marker  = what you asked for
+   carbon  = my notes (hidden until you switch them on)
+   redpen  = edits and comments on the scripts
+------------------------------------------------------------- */
+:root{
+  --page:#ffffff;
+  --desk:#f1f2f4;
+  --ink:#16181b;
+  --ink-soft:#585e66;
+  --rule:#dfe2e6;
+  --steel:#c9ced4;
+  --marker:#ffd84d;
+  --marker-soft:#fff3bf;
+  --carbon:#2b3aa0;
+  --carbon-soft:#eef0fb;
+  --redpen:#d1342f;
+  --redpen-soft:#fdecea;
+  --green:#1f7a4a;
+  --slip:#fde3e9;
+  --slip-edge:#f1bccb;
+  --chalk:#ffffff;
+  --board:#16181b;
+  --white:#ffffff;
+  --paper:#f1f2f4;
+  --chilli:#d1342f;
+  --display:"Big Shoulders Display","Arial Narrow",sans-serif;
+  --body:"Atkinson Hyperlegible",system-ui,sans-serif;
+  --hand:"Kalam","Comic Sans MS",cursive;
+  --main:680px;
+  --margin:360px;
+  --r-small:6px;
+  --r-token:10px;
+  --measure:66ch;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:76px}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important; transition:none!important} }
+body{margin:0; background:var(--page); color:var(--ink); font-family:var(--body); font-size:19px; line-height:1.6; -webkit-font-smoothing:antialiased}
+a{color:var(--ink); text-decoration-color:var(--marker); text-decoration-thickness:3px; text-underline-offset:3px}
+a:hover{background:var(--marker-soft)}
+:focus-visible{outline:3px solid var(--carbon); outline-offset:3px; border-radius:2px}
+button{font:inherit; color:inherit; cursor:pointer}
+p{margin:0 0 .85em}
+.wrap{max-width:calc(var(--main) + var(--margin) + 92px); margin:0 auto; padding:0 24px}
+.prose{max-width:var(--measure)}
+.hand{font-family:var(--hand); color:var(--carbon)}
+.small{font-size:15px; color:var(--ink-soft)}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+
+/* ------------------------------------------------------------
+   Sticky bar with the notes switch
+------------------------------------------------------------- */
+.bar{position:sticky; top:0; z-index:20; background:rgba(255,255,255,.94); backdrop-filter:blur(6px); border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex; align-items:center; gap:18px; height:60px}
+.bar .me{font-family:var(--display); font-weight:900; font-size:24px; white-space:nowrap}
+.bar nav{display:flex; gap:4px; overflow-x:auto; flex:1; scrollbar-width:none}
+.bar nav a{font-size:15px; font-weight:700; text-decoration:none; padding:6px 10px; border-radius:999px; white-space:nowrap; color:var(--ink-soft)}
+.bar nav a.on{background:var(--marker); color:var(--ink)}
+.bar nav a:hover{background:var(--desk)}
+
+.switch{
+  display:inline-flex; align-items:center; gap:10px; border:2px solid var(--ink); background:var(--page);
+  border-radius:999px; padding:5px 14px 5px 6px; font-weight:700; font-size:15px; white-space:nowrap;
+}
+.switch .knob{width:40px; height:22px; border-radius:999px; background:var(--steel); position:relative; transition:background .2s}
+.switch .knob::after{content:""; position:absolute; top:3px; left:3px; width:16px; height:16px; border-radius:50%; background:#fff; transition:transform .2s; box-shadow:0 1px 2px rgba(0,0,0,.3)}
+.switch[aria-checked="true"]{background:var(--carbon-soft); border-color:var(--carbon); color:var(--carbon)}
+.switch[aria-checked="true"] .knob{background:var(--carbon)}
+.switch[aria-checked="true"] .knob::after{transform:translateX(18px)}
+.switch.big{font-size:18px; padding:8px 20px 8px 8px; box-shadow:3px 3px 0 var(--ink)}
+.switch.big .knob{width:52px; height:28px}
+.switch.big .knob::after{width:22px; height:22px}
+.switch.big[aria-checked="true"] .knob::after{transform:translateX(24px)}
+
+/* ------------------------------------------------------------
+   Opening
+------------------------------------------------------------- */
+.safety{background:var(--marker); padding:12px 0; font-size:16.5px; line-height:1.45}
+.safety b{font-weight:700}
+.open{padding:44px 0 10px}
+.open h1{font-family:var(--display); font-weight:900; font-size:clamp(46px,7vw,84px); line-height:.92; margin:0 0 14px}
+.open .lede{font-size:22px; line-height:1.45; max-width:30ch; margin:0 0 26px}
+.contents{display:grid; grid-template-columns:repeat(4,1fr); gap:0; border:2px solid var(--ink); border-radius:var(--r-small); overflow:hidden; margin:0 0 22px}
+.contents a{display:flex; flex-direction:column; gap:4px; padding:14px 16px 16px; text-decoration:none; border-right:2px solid var(--ink); background:var(--page)}
+.contents a:last-child{border-right:0}
+.contents a:hover{background:var(--marker-soft)}
+.contents .num{font-family:var(--display); font-weight:900; font-size:40px; line-height:.9}
+.contents b{font-size:17px; line-height:1.25}
+.contents span{font-size:14.5px; color:var(--ink-soft); line-height:1.35}
+.bar-links{display:flex; gap:14px; align-items:center; font-size:14px; font-weight:600; white-space:nowrap}
+.bar-links a{color:var(--ink); text-underline-offset:3px}
+.bar-links a[aria-disabled="true"]{color:var(--ink-soft); pointer-events:none; text-decoration-style:dashed}
+@media (max-width:640px){
+  .bar .wrap{gap:10px}
+  .bar-now{display:none}
+  .bar .me{font-size:16px !important}
+  .bar-links{gap:9px; font-size:12.5px}
+  .bar .switch{font-size:13px; gap:8px}
+}
+@media (max-width:370px){ .bar .me{font-size:14px !important} .bar-links a#link-drive{display:none} }
+.lbl-short{display:none}
+@media (max-width:640px){ .lbl-full{display:none} .lbl-short{display:inline} }
+.howto-note{margin:6px 0 0; font-size:16px; color:var(--ink-soft); max-width:780px; text-align:justify}
+.howto{display:flex; flex-wrap:wrap; align-items:center; gap:14px 22px; margin:6px 0 0}
+.howto p{margin:0; font-size:17px; color:var(--ink-soft); max-width:46ch}
+.plain{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 0; font-size:15.5px; color:var(--ink-soft); align-items:center}
+.plain a{font-weight:700}
+.plain a[aria-disabled="true"]{color:var(--ink-soft); pointer-events:none; text-decoration-style:dashed}
+
+/* ------------------------------------------------------------
+   Answers and the margin
+------------------------------------------------------------- */
+.answer{padding:64px 0 20px; border-top:1px solid var(--rule)}
+.answer:first-of-type{border-top:0}
+.a-head{display:grid; grid-template-columns:minmax(0,var(--main)) var(--margin); gap:0 44px; align-items:end; margin-bottom:22px}
+.a-head h2{font-family:var(--display); font-weight:900; font-size:clamp(40px,5vw,62px); line-height:.95; margin:0; display:flex; gap:16px; align-items:baseline}
+.a-head h2 .n0{background:var(--marker); padding:0 .16em; border-radius:3px}
+.a-head .short{font-size:20px; line-height:1.45; margin:12px 0 0; color:var(--ink)}
+
+.r{display:grid; grid-template-columns:minmax(0,var(--main)) var(--margin); gap:0 44px; align-items:start}
+.r > .m{min-width:0}
+.r{position:relative}
+@media (min-width:1061px){
+  .r > .n{position:absolute; top:0; left:calc(var(--main) + 44px); width:var(--margin)}
+  body.notes-on [data-script] > .r > .n{position:static; width:auto; margin:12px 0 12px}
+}
+.n{
+  font-family:var(--hand); color:var(--carbon); font-size:17px; line-height:1.38;
+  border-left:3px solid var(--carbon); padding:2px 0 2px 14px; margin:0 0 16px;
+  opacity:0; visibility:hidden; transform:translateX(-10px); max-height:0; overflow:hidden; margin-bottom:0; padding-top:0; padding-bottom:0;
+  transition:opacity .3s, transform .3s, visibility .3s;
+}
+.n a{color:var(--carbon); text-decoration-color:var(--carbon); text-decoration-thickness:1px}
+.n a:hover{background:var(--carbon-soft)}
+.n .src{display:block; font-family:var(--body); font-size:13.5px; color:#6a74b8; margin-top:4px}
+body.notes-on .n{opacity:1; visibility:visible; transform:none; max-height:none; overflow:visible; margin-bottom:16px; padding-top:2px; padding-bottom:2px}
+.side{min-width:0}
+
+/* the highlighter: phrases light up when notes are on */
+.hl{background:linear-gradient(var(--marker-soft),var(--marker-soft)) no-repeat 0 85%/0% 45%; transition:background-size .5s ease}
+body.notes-on .hl{background-size:100% 45%}
+
+/* ------------------------------------------------------------
+   Answer 1: script
+------------------------------------------------------------- */
+.tabs{display:flex; flex-wrap:wrap; gap:10px; margin:0 0 22px}
+.tab{border:2px solid var(--ink); background:var(--page); border-radius:var(--r-token); padding:9px 16px 10px 14px; text-align:left; display:grid; gap:1px; box-shadow:3px 3px 0 var(--ink)}
+.tab b{font-family:var(--display); font-size:26px; line-height:1}
+.tab span{font-size:14.5px; color:var(--ink-soft)}
+.tab[aria-selected="true"]{background:var(--marker)}
+.tab:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
+.pitch{font-size:20px; line-height:1.5; margin:0 0 18px}
+.line{display:grid; grid-template-columns:72px 1fr; gap:14px; padding:14px 0; border-top:1px solid var(--rule)}
+.line .t{font-family:var(--display); font-weight:700; font-size:20px; line-height:1.3; color:var(--ink-soft)}
+.line .os{display:block; font-size:15.5px; color:var(--ink-soft); line-height:1.4; margin-bottom:4px}
+.line .os::before{content:"On screen: "; font-weight:700}
+.line .vo{font-size:20px; line-height:1.45; font-weight:700}
+.line.hook{background:linear-gradient(90deg, var(--marker-soft), transparent 80%); border-top:2px solid var(--ink)}
+.line.hook .t{color:var(--ink)}
+.cap{background:var(--desk); border-radius:var(--r-small); padding:16px 18px; margin:16px 0 0; font-size:17px}
+.cap b{display:block; font-family:var(--display); font-size:22px; line-height:1; margin-bottom:6px}
+.after{border:2px solid var(--ink); border-radius:var(--r-small); padding:16px 18px; margin:16px 0 0}
+.after > b{display:block; font-family:var(--display); font-size:22px; line-height:1; margin-bottom:6px}
+.after p{font-size:17px}
+.slider{width:100%; margin:8px 0 2px; accent-color:var(--redpen)}
+.slider-scale{display:flex; justify-content:space-between; font-size:14px; color:var(--ink-soft)}
+.game-out{font-family:var(--hand); color:var(--carbon); font-size:18px; min-height:1.4em; margin-top:6px}
+.quiz{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px}
+.quiz button{border:2px solid var(--ink); background:var(--page); border-radius:var(--r-small); padding:7px 10px; text-align:left; font-size:16px}
+.quiz button[aria-pressed="true"]{background:var(--marker)}
+.refs{margin:16px 0 0; font-size:16.5px}
+.refs b{font-family:var(--display); font-size:22px; display:block; line-height:1; margin-bottom:6px}
+.refs ul{margin:0; padding-left:20px}
+.refs li{margin:3px 0}
+
+.main-answer{margin-bottom:10px}
+.extra-mala{margin-top:56px; padding-top:30px; border-top:2px dashed var(--steel)}
+.mala-title{font-family:var(--display); font-weight:900; font-size:36px; line-height:1; margin:0 0 12px}
+.btn-recut{border:2px solid var(--ink); background:var(--page); border-radius:999px; padding:8px 18px; font-weight:700; margin:6px 0 10px; box-shadow:3px 3px 0 var(--ink)}
+.btn-recut[aria-expanded="true"]{background:var(--marker)}
+.recut[hidden]{display:none}
+.recut{animation:drop .3s ease-out}
+
+/* receipts drawer */
+details.receipts{margin:22px 0 0; border:2px dashed var(--carbon); border-radius:var(--r-small); background:var(--carbon-soft)}
+details.receipts > summary{list-style:none; cursor:pointer; padding:12px 16px; font-family:var(--hand); color:var(--carbon); font-size:20px}
+details.receipts > summary::-webkit-details-marker{display:none}
+details.receipts > summary::before{content:"+ "; font-family:var(--body); font-weight:700}
+details.receipts[open] > summary::before{content:"– "}
+details.receipts .in{padding:4px 16px 18px}
+.versus{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:0 0 14px}
+.vs-col{background:var(--page); border:2px solid var(--ink); border-radius:var(--r-small); padding:14px 16px}
+.vs-who{display:flex; justify-content:space-between; align-items:baseline}
+.vs-who b{font-family:var(--display); font-size:22px}
+.vs-who span{font-size:14px; color:var(--ink-soft)}
+.vs-bar{height:16px; background:var(--desk); border-radius:3px; margin:8px 0 4px; overflow:hidden}
+.vs-bar i{display:block; height:100%; background:var(--ink); border-radius:3px}
+.vs-col.loser .vs-bar i{background:var(--steel)}
+.vs-num{font-family:var(--display); font-weight:900; font-size:40px; line-height:1}
+.vs-line{font-style:italic; margin-top:6px; color:var(--ink-soft); font-size:16px}
+.embed-pair{display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:start}
+.embed .instagram-media{min-width:0!important; width:100%!important; margin:0!important; border-radius:10px!important}
+.embed-fallback{display:flex; flex-direction:column; justify-content:flex-end; gap:4px; aspect-ratio:4/5; max-height:380px; background:var(--ink); color:#fff; border-radius:10px; padding:18px; text-decoration:none}
+.embed-fallback:hover{background:#2a2d32}
+.embed-fallback b{font-family:var(--display); font-size:26px; line-height:1}
+.embed-fallback span{font-size:14px; color:#c9ced4}
+.embed-fallback .play-ico{font-size:40px; margin-bottom:auto; color:var(--marker)}
+.yt-frame{aspect-ratio:16/9; background:var(--ink); border-radius:10px; overflow:hidden}
+.yt-frame iframe{width:100%; height:100%; border:0; display:block}
+.yt-frame button{width:100%; height:100%; border:0; background:var(--ink) center/cover; color:#fff; font-family:var(--display); font-size:26px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px}
+
+/* ------------------------------------------------------------
+   Answer 2: creator
+------------------------------------------------------------- */
+.facet{padding:12px 0 6px; border-top:1px solid var(--rule)}
+.facet h3{font-family:var(--display); font-weight:700; font-size:28px; line-height:1; margin:0 0 6px}
+.facet p{margin:0 0 .6em}
+.take{list-style:none; padding:0; margin:8px 0 0}
+.take li{display:grid; grid-template-columns:30px 1fr; padding:9px 0; border-top:1px solid var(--rule)}
+.take li::before{content:"→"; font-weight:700}
+.links{display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 0}
+.links a{border:2px solid var(--ink); border-radius:999px; padding:5px 14px; text-decoration:none; font-weight:700; font-size:16px}
+.links a:hover{background:var(--marker)}
+.mention{margin-top:30px; border:2px dashed var(--ink); border-radius:var(--r-small); padding:18px 20px}
+.mention h3{font-family:var(--display); font-weight:900; font-size:30px; line-height:1; margin:0 0 10px}
+.mention .hand{font-size:19px}
+.creator-embed{position:sticky; top:84px}
+.creator-embed .tiktok-embed{margin:0!important; min-width:0!important; max-width:300px!important}
+
+/* ------------------------------------------------------------
+   Answer 3: tracked changes
+------------------------------------------------------------- */
+.seg{display:inline-flex; border:2px solid var(--ink); border-radius:999px; overflow:hidden; margin:0 0 18px}
+.seg button{border:0; background:var(--page); padding:7px 16px; font-weight:700; font-size:15.5px}
+.seg button[aria-pressed="true"]{background:var(--ink); color:#fff}
+.doc{border:1px solid var(--rule); border-radius:var(--r-small); padding:6px 22px 10px; box-shadow:0 1px 0 var(--rule), 0 10px 30px -18px rgba(0,0,0,.25)}
+.doc h3{font-family:var(--display); font-weight:900; font-size:34px; line-height:1; margin:14px 0 2px}
+.doc .where{font-size:15px; color:var(--ink-soft); margin:0 0 8px}
+.verdict{font-family:var(--hand); color:var(--redpen); font-size:21px; line-height:1.3; margin:0 0 12px}
+.tl{padding:10px 0; border-top:1px solid var(--rule); font-size:18px; line-height:1.55}
+.tl .who{font-weight:700; font-size:14px; color:var(--ink-soft); display:block}
+del{color:var(--redpen); text-decoration:line-through; text-decoration-thickness:2px; background:var(--redpen-soft)}
+ins{text-decoration:none; background:#e6f4ec; color:#0f5132; border-bottom:2px solid var(--green)}
+.moved{font-family:var(--hand); color:var(--redpen); font-size:16px; white-space:nowrap}
+.cm{display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:var(--redpen); color:#fff; font-size:13px; font-weight:700; vertical-align:2px; margin:0 2px}
+.c{font-size:16px; line-height:1.45; background:var(--redpen-soft); border-left:3px solid var(--redpen); padding:8px 12px; margin:10px 0 12px; border-radius:0 6px 6px 0}
+.c .cm{margin-right:6px}
+.c.good{background:#e6f4ec; border-color:var(--green)}
+.c.good .cm{background:var(--green)}
+.doc.clean del{display:none}
+.doc.clean ins{background:none; border:0; color:inherit}
+.doc.clean .moved, .doc.clean .cm{display:none}
+.doc.clean .tl.gone{display:none}
+.side.cmts.hidden{visibility:hidden}
+.sbs,.sbs-fb{display:none}
+#a3.sbs-on .sbs,#a3.sbs-on .sbs .sbs-fb{display:block}
+#a3.sbs-on .r.scr{grid-template-columns:1fr}
+#a3.sbs-on .r.scr .doc,#a3.sbs-on .r.scr .side.cmts{display:none}
+.sbs h3{font-family:var(--display); font-weight:400; font-size:28px; line-height:1.1; letter-spacing:-.02em; margin:0 0 2px}
+.sbs .where{font-size:15px; color:var(--ink-soft); margin:0 0 14px}
+.sbs-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:start}
+.sbs-col{border:1px solid var(--rule); border-radius:var(--r-small); padding:14px 20px 8px; background:var(--page)}
+.sbs-col.new{border-color:var(--green-brand); box-shadow:var(--lift)}
+.sbs-h{display:block; font-family:var(--display); font-weight:600; font-size:18px; margin:0 0 4px}
+.sbs .tl{font-size:16.5px}
+.sbs del,.sbs ins{background:none; border:0; color:inherit; text-decoration:none}
+.sbs-fb{margin:16px 0 0; background:var(--desk); border-radius:var(--r-small); padding:16px 20px}
+.sbs-fb .fb-h{display:block; font-family:var(--display); font-weight:600; font-size:18px; margin:0 0 6px}
+.sbs-fb ul{margin:0; padding-left:20px; font-size:16.5px}
+.sbs-fb li{margin:4px 0}
+@media (max-width:760px){ .sbs-grid{grid-template-columns:1fr} }
+.why-blr{background:var(--desk); border-top:0; margin-top:40px}
+.city-h{font-family:var(--display); font-weight:900; font-size:clamp(36px,4.6vw,56px); line-height:.95; margin:0 0 10px}
+.city-lede{font-size:20px; max-width:56ch; margin:0 0 26px}
+.city-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+.city-card{background:var(--page); border:2px solid var(--ink); border-radius:var(--r-small); padding:20px 22px 16px; box-shadow:4px 4px 0 var(--ink); display:flex; flex-direction:column}
+.city-card .big-num{font-family:var(--display); font-weight:900; font-size:60px; line-height:.9}
+.city-card h3{font-family:var(--display); font-weight:700; font-size:26px; line-height:1.05; margin:4px 0 12px}
+.city-card p{font-size:17px; line-height:1.5}
+.city-card .so{background:var(--marker-soft); border-left:4px solid var(--marker); padding:10px 12px; border-radius:0 4px 4px 0}
+.city-card .src-line{margin:auto 0 0; padding-top:6px; font-size:13.5px; color:var(--ink-soft)}
+.city-card .src-line a{text-decoration-thickness:1px}
+@media (max-width:860px){ .city-grid{grid-template-columns:1fr} }
+.brief5{counter-reset:q; list-style:none; padding:0; margin:12px 0}
+.brief5 li{counter-increment:q; display:grid; grid-template-columns:40px 1fr; padding:9px 0; border-top:1px solid var(--rule)}
+.brief5 li::before{content:counter(q); font-family:var(--display); font-weight:900; font-size:28px; line-height:1}
+
+/* ------------------------------------------------------------
+   Answer 4: videos
+------------------------------------------------------------- */
+.tapes{display:grid; gap:40px; margin-top:12px; max-width:860px}
+.tape{margin:0}
+.screen-l{position:relative; width:100%; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#141210; box-shadow:0 0 0 8px #141210, 0 18px 40px -12px rgba(0,0,0,.35)}
+.screen-l video, .screen-l iframe{width:100%; height:100%; object-fit:contain; border:0; display:block; background:#000}
+.tape figcaption{margin-top:18px; font-family:var(--display); font-size:24px; line-height:1.15}
+.tape figcaption span{display:block; font-family:var(--body); font-size:12px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--carbon); margin-bottom:6px}
+.reels{display:grid; grid-template-columns:repeat(3,1fr); gap:28px; justify-items:center; margin-top:8px}
+.reel-card{display:flex; flex-direction:column; align-items:center; text-align:center; max-width:280px}
+.phone{position:relative; width:240px; aspect-ratio:9/19.5; background:#111; border-radius:36px; padding:11px; box-shadow:0 18px 40px -10px rgba(0,0,0,.35), inset 0 0 0 2px #333}
+.phone::before{content:""; position:absolute; top:17px; left:50%; width:80px; height:21px; transform:translateX(-50%); background:#111; border-radius:12px; z-index:3}
+.screen{position:relative; width:100%; height:100%; border-radius:26px; overflow:hidden; background:#1b1b1b}
+.empty{height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; background:repeating-linear-gradient(135deg,#1a1a1a 0 14px,#202020 14px 28px); color:#bbb; padding:24px}
+.rec{display:inline-flex; align-items:center; gap:8px; font-weight:700; color:#eee; font-size:15px}
+.rec i{width:10px; height:10px; border-radius:50%; background:var(--redpen); animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.empty .hand{color:#d9d9d9; font-size:17px; line-height:1.25}
+.screen video, .screen iframe{width:100%; height:100%; object-fit:cover; border:0; display:block; background:#000}
+.reel-card h3{font-family:var(--display); font-size:28px; margin:16px 0 4px; line-height:1}
+.reel-card p{font-size:16px; color:var(--ink-soft); margin:0}
+.reel-card .n{text-align:left; margin-top:10px}
+
+/* ------------------------------------------------------------
+   Slips used in the extras
+------------------------------------------------------------- */
+.why{background:none; border:0; padding:0 2px; color:var(--carbon); font-family:var(--hand); font-size:.95em; line-height:1; border-bottom:2px dotted var(--carbon); white-space:nowrap}
+.why::before{content:"✎ "}
+.why[aria-expanded="true"]{background:var(--slip)}
+.slip{display:block; margin:10px 0 14px; max-width:58ch; background:var(--slip); color:var(--carbon); font-family:var(--hand); font-size:18px; line-height:1.35; padding:12px 16px; border-left:3px dashed var(--slip-edge); animation:drop .28s ease-out}
+.slip[hidden]{display:none}
+@keyframes drop{from{opacity:0; transform:translateY(-6px)} to{opacity:1; transform:none}}
+.s-title{font-family:var(--display); font-weight:900; font-size:clamp(40px,5vw,62px); line-height:.95; margin:0}
+
+
+/* ------------------------------------------------------------
+   Extra helpings
+------------------------------------------------------------- */
+.extras-gate{
+  background:var(--board); color:var(--chalk); padding:40px 0 44px; margin-top:56px;
+}
+.extras-gate .s-title{color:var(--chalk)}
+.extras-gate p{color:#cfe3d6}
+.open-extras{margin-top:10px; background:var(--marker); color:var(--ink); border:0; border-radius:999px; padding:12px 22px; font-weight:700; font-size:18px}
+.extras[hidden]{display:none}
+.extras section{padding-top:48px}
+.sub-title{font-family:var(--display); font-weight:900; font-size:clamp(32px,4vw,46px); line-height:1; margin:0 0 10px}
+
+/* bar chart */
+.chart{margin:16px 0 8px; max-width:820px; position:relative}
+.why-blr > section{padding:44px 0 10px}
+.why-blr .part-head{padding-top:56px}
+.why-blr .bar-row .n{background:var(--desk)}
+.sources-sec details.sources{margin-top:18px}
+.part-head{padding-top:28px}
+.part-head + section{padding-top:8px}
+.part-n{display:inline-block; font-family:var(--body); font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--chilli); margin-bottom:6px}
+.part-t{font-family:var(--display); font-weight:900; font-size:clamp(38px,5vw,58px); line-height:1; margin:0 0 10px; padding-bottom:14px; border-bottom:3px solid var(--ink)}
+.bar-row .n{grid-column:1/-1; margin-left:212px; position:relative; z-index:2; background:var(--page); justify-self:start; padding-right:8px}
+body.notes-on .bar-row .n{margin-bottom:6px}
+@media (max-width:700px){.bar-row .n{margin-left:0}}
+.bar-row{display:grid; grid-template-columns:200px 1fr 64px; gap:12px; align-items:center; padding:5px 0; width:100%; background:none; border:0; text-align:left}
+.bar-row .lab{font-size:16px}
+.bar-row .track{height:20px; position:relative}
+.bar-row .fill{position:absolute; left:0; top:0; bottom:0; background:var(--ink); border-radius:0 3px 3px 0; width:0; transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.bar-row.below .fill{background:var(--steel)}
+.bar-row .val{font-family:var(--display); font-weight:700; font-size:20px; text-align:right}
+.median-line{position:absolute; top:0; bottom:0; width:0; border-left:2px dashed var(--chilli); pointer-events:none}
+.median-line span{position:absolute; top:-26px; left:6px; white-space:nowrap; font-family:var(--hand); color:var(--chilli); font-size:17px}
+.bar-row:hover .lab, .bar-row:focus-visible .lab{text-decoration:underline}
+.chart-note{font-family:var(--hand); color:var(--carbon); font-size:18px; min-height:1.5em}
+
+/* clock strip */
+.clock{display:grid; grid-template-columns:repeat(4,1fr); gap:0; border:2px solid var(--ink); max-width:820px; margin:12px 0}
+.slot{padding:14px 14px 12px; border-right:2px solid var(--ink); background:var(--white)}
+.slot:last-child{border-right:0}
+.slot b{display:block; font-family:var(--display); font-size:22px}
+.slot .big{font-family:var(--display); font-weight:900; font-size:40px; line-height:1}
+.slot .n{font-size:14px; color:var(--ink-soft)}
+.slot.bad{background:repeating-linear-gradient(135deg, #fbe7e7 0 10px, #f7dada 10px 20px)}
+.slot.bad .big{color:var(--chilli)}
+
+/* comment wall */
+.wall{display:flex; gap:16px; overflow-x:auto; padding:10px 2px 18px; scroll-snap-type:x mandatory}
+.cmt{
+  flex:0 0 270px; scroll-snap-align:start; background:var(--white); border:2px solid var(--ink); border-radius:16px 16px 16px 4px;
+  padding:14px 16px; display:flex; flex-direction:column; gap:8px;
+}
+.cmt .reel{font-family:var(--display); font-size:20px; line-height:1}
+.cmt .views{font-size:14px; color:var(--ink-soft)}
+.cmt q{font-size:17px}
+.cmt .likes{margin-top:auto; font-size:14px; color:var(--chilli); font-weight:700}
+
+/* vs mini */
+.mini{display:grid; grid-template-columns:repeat(3,1fr); gap:0; border:2px solid var(--ink); max-width:820px; background:var(--white)}
+.mini div{padding:14px 16px; border-right:2px solid var(--ink)}
+.mini div:last-child{border-right:0}
+.mini .k{font-size:15px; color:var(--ink-soft)}
+.mini .v{font-family:var(--display); font-weight:900; font-size:30px; line-height:1.05}
+.mini .v small{font-weight:700; font-size:18px; color:var(--ink-soft)}
+
+/* 2026 piles */
+.piles{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:12px}
+.pile h4{font-family:var(--display); font-size:28px; margin:0 0 8px; line-height:1}
+.pile ul{list-style:none; padding:0; margin:0}
+.pile li{background:var(--white); border:2px solid var(--ink); border-radius:var(--r-small); padding:10px 12px; margin-bottom:10px; font-size:16.5px}
+.pile li b{font-family:var(--display); font-size:24px; display:block; line-height:1}
+.pile.good li{border-left:8px solid #1f7a4a}
+.pile.bad li{border-left:8px solid var(--chilli)}
+.pile.shift li{border-left:8px solid var(--carbon)}
+
+/* bets */
+.bets{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:12px}
+.bet{
+  text-align:left; background:var(--white); border:2px solid var(--ink); border-radius:var(--r-token);
+  padding:14px 14px 12px; display:flex; flex-direction:column; gap:6px; min-height:150px; position:relative;
+}
+.bet b{font-family:var(--display); font-size:26px; line-height:1}
+.bet span{font-size:15px; color:var(--ink-soft)}
+.bet .fav{position:absolute; top:-12px; right:10px; background:var(--marker); font-family:var(--hand); font-size:15px; padding:2px 8px; border-radius:3px; transform:rotate(3deg); color:var(--ink)}
+.bet[aria-expanded="true"]{background:var(--ink); color:var(--white)}
+.bet[aria-expanded="true"] span{color:#cfd3d0}
+.bet[aria-expanded="true"] .fav{color:var(--ink)}
+.bet-detail{margin-top:16px; background:var(--white); border:2px solid var(--ink); border-radius:var(--r-small); padding:20px 22px; max-width:820px}
+.bet-detail[hidden]{display:none}
+.bet-detail h4{font-family:var(--display); font-size:34px; margin:0 0 8px; line-height:1}
+.bet-detail dl{display:grid; grid-template-columns:120px 1fr; gap:8px 16px; margin:0}
+.bet-detail dt{font-family:var(--hand); color:var(--carbon); font-size:19px}
+.bet-detail dd{margin:0}
+
+/* specials list */
+.specials{list-style:none; padding:0; margin:10px 0; max-width:820px}
+.specials li{display:grid; grid-template-columns:1fr; padding:10px 0; border-top:2px dashed var(--steel)}
+.specials li:last-child{border-bottom:2px dashed var(--steel)}
+.specials b{font-family:var(--display); font-size:24px; line-height:1.05}
+.specials span{color:var(--ink-soft); font-size:16.5px}
+
+/* calendar */
+.weeks{display:grid; grid-template-columns:repeat(4,1fr); gap:0; border:2px solid var(--ink); background:var(--white)}
+.week{padding:14px; border-right:2px solid var(--ink)}
+.week:last-child{border-right:0}
+.week .d{font-family:var(--display); font-weight:900; font-size:24px}
+.week .a{font-weight:700; margin:6px 0}
+.week ul{padding-left:18px; margin:0; font-size:15px; color:var(--ink-soft)}
+
+/* sources */
+details.sources{margin:30px 0 0; background:var(--white); border:2px solid var(--ink); border-radius:var(--r-small); max-width:900px}
+details.sources summary{padding:14px 18px; font-family:var(--display); font-weight:700; font-size:24px; cursor:pointer}
+details.sources .in{padding:0 18px 18px; font-size:15.5px}
+details.sources h5{font-family:var(--hand); color:var(--carbon); font-size:19px; font-weight:400; margin:14px 0 4px}
+details.sources ul{margin:0; padding-left:20px}
+
+
+
+/* extras restyle for the white page */
+.extras-gate{background:var(--desk); color:var(--ink); padding:48px 0; margin-top:60px}
+.extras-gate .s-title{color:var(--ink)}
+.extras-gate p{color:var(--ink-soft)}
+.open-extras{background:var(--ink); color:#fff}
+.extras section{padding:44px 0 10px}
+.sub-title{font-family:var(--display); font-weight:900; font-size:clamp(32px,4vw,46px); line-height:1; margin:0 0 10px}
+
+footer{padding:56px 0 70px; color:var(--ink-soft); border-top:1px solid var(--rule); margin-top:40px}
+footer .sign{font-family:var(--hand); color:var(--carbon); font-size:24px}
+
+/* ------------------------------------------------------------
+   Responsive: margin notes drop under the text they belong to
+------------------------------------------------------------- */
+@media (max-width:1060px){
+  .r, .a-head{grid-template-columns:1fr}
+  .n{display:none; margin:6px 0 14px}
+  body.notes-on .n{display:block}
+  .side.cmts{margin-top:-4px}
+  .creator-embed{position:static; margin:10px 0 18px}
+  .bar nav{display:none}
+}
+@media (max-width:760px){
+  body{font-size:18px}
+  .contents{grid-template-columns:1fr 1fr}
+  .contents a:nth-child(2){border-right:0}
+  .contents a:nth-child(-n+2){border-bottom:2px solid var(--ink)}
+  .reels{grid-template-columns:1fr}
+  .versus, .embed-pair, .quiz{grid-template-columns:1fr}
+  .line{grid-template-columns:56px 1fr}
+  .line .vo{font-size:18.5px}
+  .bar .me{font-size:20px}
+  .switch .lbl-long{display:none}
+  .bar-links{gap:10px; font-size:13px}
+}
+@media (max-width:900px){
+  .piles{grid-template-columns:1fr}
+  .bets{grid-template-columns:repeat(2,1fr)}
+  .weeks, .clock{grid-template-columns:1fr 1fr}
+  .week:nth-child(2n), .slot:nth-child(2n){border-right:0}
+  .week:nth-child(-n+2), .slot:nth-child(-n+2){border-bottom:2px solid var(--ink)}
+}
+@media (max-width:620px){
+  .bets{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:120px 1fr 52px}
+  .mini{grid-template-columns:1fr}
+  .mini div{border-right:0; border-bottom:2px solid var(--ink)}
+  .mini div:last-child{border-bottom:0}
+}
+
+/* ============================================================
+   Dineout palette. From Dineout's 2026 rebrand book:
+   Dineout Green leads, Swiggy Orange backs it up, black + white.
+   Green is a fill (with black type). Deep orange carries my notes.
+============================================================= */
+:root{
+  --page:#ffffff;
+  --desk:#f6f5f1;
+  --ink:#111111;
+  --ink-soft:#5d6063;
+  --rule:#e7e5df;
+  --steel:#cfd2cc;
+  --green-brand:#0eaf79;
+  --green-ink:#08714f;
+  --orange-brand:#ff5200;
+  --marker:#0eaf79;          /* fills: chips, active states */
+  --marker-soft:#e2f5ed;     /* highlighter, hovers */
+  --carbon:#c43e00;          /* my notes: deep Swiggy orange */
+  --carbon-soft:#fff2ea;
+  --redpen:#c8262f;
+  --redpen-soft:#fcebec;
+  --green:#08714f;
+  --slip:#fff2ea;
+  --slip-edge:#f8ae88;
+  --chilli:#ff5200;
+  --board:#111111;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --hand:"Fraunces",Georgia,serif;
+  --r-small:12px;
+  --r-token:14px;
+  --lift:0 1px 2px rgba(17,17,17,.05), 0 10px 28px -14px rgba(17,17,17,.22);
+}
+body{font-size:18px; line-height:1.62; font-feature-settings:"ss01"}
+::selection{background:var(--marker-soft)}
+a{text-decoration-color:var(--green-brand); text-decoration-thickness:2px}
+a:hover{background:var(--marker-soft)}
+:focus-visible{outline-color:var(--orange-brand)}
+
+/* type: one editorial serif for display, set lighter and tighter */
+.open h1,.a-head h2,.s-title,.sub-title,.city-h,.mala-title,.facet h3,.mention h3,.doc h3,
+.reel-card h3,.city-card h3,.bet-detail h4,.pile h4,.bar .me{font-weight:600; letter-spacing:-.02em}
+.open h1{font-size:clamp(40px,6.2vw,74px); line-height:1.02}
+.open h1 em{font-style:italic; font-weight:400; color:var(--green-ink)}
+.a-head h2{font-size:clamp(34px,4.4vw,52px); line-height:1.04; gap:14px}
+.a-head h2 .n0{background:var(--marker); color:var(--ink); font-family:var(--body); font-weight:700; font-size:.42em; letter-spacing:0; padding:.32em .62em; border-radius:999px; align-self:center}
+.s-title{font-size:clamp(34px,4.4vw,52px); line-height:1.04}
+.sub-title{font-size:clamp(28px,3.4vw,38px); line-height:1.08}
+.city-h{font-size:clamp(32px,4.2vw,48px); line-height:1.04}
+.mala-title{font-size:30px; line-height:1.1}
+.bar .me{font-size:20px}
+.facet h3{font-size:22px; line-height:1.15}
+.mention h3{font-size:24px}
+.doc h3{font-size:28px}
+.reel-card h3{font-size:22px}
+.city-card h3{font-size:21px; line-height:1.2}
+.bet-detail h4{font-size:28px}
+.pile h4{font-size:22px}
+
+/* small labels move to the body face */
+.cap b,.refs b,.after > b,.vs-who b,.embed-fallback b,.slot b,.cmt .reel,.tab b,.bet b,.pile li b,.specials b,.week .d{font-family:var(--display); font-weight:600; letter-spacing:-.01em}
+.cap b,.refs b,.after > b{font-size:18px}
+.tab b{font-size:20px}
+.bet b{font-size:21px}
+.pile li b{font-size:21px}
+.specials b{font-size:20px; line-height:1.25}
+.week .d{font-size:19px}
+.slot b{font-size:16px; font-family:var(--body); font-weight:700}
+.cmt .reel{font-size:18px}
+.vs-who b{font-size:19px}
+.embed-fallback b{font-size:20px}
+.line .t{font-family:var(--body); font-weight:700; font-size:14px; letter-spacing:.02em; font-variant-numeric:tabular-nums; padding-top:3px}
+.line .vo{font-weight:500; font-size:19px}
+.line.hook{background:linear-gradient(90deg,var(--marker-soft),transparent 85%); border-top:1px solid var(--ink)}
+.contents .num,.city-card .big-num,.vs-num,.slot .big,.mini .v{font-family:var(--display); font-weight:600; letter-spacing:-.02em}
+.contents .num{font-size:30px; color:var(--green-ink)}
+.city-card .big-num{font-size:46px; line-height:1; color:var(--ink)}
+.vs-num{font-size:34px}
+.slot .big{font-size:32px}
+.mini .v{font-size:26px}
+.brief5 li::before{font-family:var(--display); font-weight:600; font-size:22px; color:var(--green-ink)}
+.yt-frame button{font-family:var(--display); font-weight:600; font-size:20px}
+
+/* the notes: an editor's marginalia, not a doodle */
+.n{font-family:var(--display); font-style:italic; font-size:16.5px; line-height:1.45; border-left:2px solid var(--carbon)}
+.n .src{font-style:normal; color:#9a5a3a}
+.hand{font-family:var(--display); font-style:italic}
+.game-out,.chart-note{font-family:var(--display); font-style:italic; font-size:17px}
+.verdict{font-family:var(--display); font-style:italic; font-size:19px}
+.moved{font-family:var(--body); font-style:italic; font-size:14px}
+.median-line span{font-family:var(--body); font-size:13px; font-weight:700; letter-spacing:.02em}
+.bet-detail dt{font-family:var(--body); font-weight:700; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--carbon); padding-top:4px}
+details.sources h5{font-family:var(--body); font-weight:700; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--carbon)}
+footer .sign{font-family:var(--display); font-style:italic; font-size:24px; color:var(--ink)}
+
+/* the strip and the bar */
+.safety{background:var(--marker-soft); font-size:15.5px; border-bottom:1px solid #c9ebdc}
+.bar nav a.on{background:var(--marker); color:var(--ink)}
+.bar nav a:hover{background:var(--desk)}
+.switch{border-width:1.5px}
+.switch.big{box-shadow:none}
+
+/* surfaces: hairlines and soft lift instead of hard offset shadows */
+.contents{border:1px solid var(--rule); border-radius:16px; box-shadow:var(--lift)}
+.contents a{border-right:1px solid var(--rule)}
+.contents a:hover{background:var(--marker-soft)}
+@media (max-width:760px){ .contents a:nth-child(-n+2){border-bottom:1px solid var(--rule)} }
+.tab{border:1px solid var(--rule); box-shadow:none; background:var(--page)}
+.tab[aria-selected="true"]{background:var(--marker-soft); border-color:var(--green-brand)}
+.tab:active{transform:none}
+.btn-recut{border:1px solid var(--ink); box-shadow:none; background:var(--page)}
+.btn-recut[aria-expanded="true"]{background:var(--ink); color:#fff}
+.btn-recut:hover{background:var(--marker-soft)}
+.cap{border-radius:var(--r-small)}
+.after{border:1px solid var(--rule); border-radius:var(--r-small)}
+.quiz button{border:1px solid var(--rule)}
+.quiz button[aria-pressed="true"]{background:var(--marker-soft); border-color:var(--green-brand)}
+.slider{accent-color:var(--green-brand)}
+.extra-mala{border-top:1px solid var(--rule)}
+details.receipts{border:1px solid var(--rule); background:var(--desk)}
+details.receipts > summary{font-family:var(--body); font-weight:700; font-size:16px; color:var(--ink)}
+details.receipts > summary::before{color:var(--green-ink)}
+.vs-col{border:1px solid var(--rule)}
+.vs-bar i{background:var(--green-brand)}
+.facet{border-top:1px solid var(--rule)}
+.links a{border:1px solid var(--ink); font-weight:500; font-size:15.5px}
+.links a:hover{background:var(--marker); border-color:var(--marker)}
+.mention{border:1px solid var(--rule); background:var(--desk)}
+.seg{border:1px solid var(--ink)}
+.doc{border-color:var(--rule); border-radius:var(--r-small)}
+.city-card{border:1px solid var(--rule); box-shadow:var(--lift); border-radius:16px}
+.city-card .so{background:var(--marker-soft); border-left:3px solid var(--green-brand)}
+.why-blr{background:var(--desk)}
+
+/* the extras */
+.extras-gate{background:var(--ink); color:#fff}
+.extras-gate .s-title{color:#fff}
+.extras-gate p{color:#c9ccce}
+.open-extras{background:var(--marker); color:var(--ink)}
+.bar-row .fill{background:var(--green-brand)}
+.bar-row.below .fill{background:var(--steel)}
+.clock,.mini,.weeks{border:1px solid var(--rule); border-radius:var(--r-small); overflow:hidden}
+.slot,.mini div,.week{border-right:1px solid var(--rule)}
+@media (max-width:900px){ .week:nth-child(-n+2), .slot:nth-child(-n+2){border-bottom:1px solid var(--rule)} }
+@media (max-width:620px){ .mini div{border-bottom:1px solid var(--rule)} }
+.slot.bad{background:repeating-linear-gradient(135deg,#fff2ea 0 10px,#ffe7d9 10px 20px)}
+.slot.bad .big{color:var(--carbon)}
+.cmt{border:1px solid var(--rule); box-shadow:var(--lift)}
+.cmt .likes{color:var(--carbon)}
+.pile li{border:1px solid var(--rule)}
+.pile.good li{border-left:4px solid var(--green-brand)}
+.pile.bad li{border-left:4px solid var(--redpen)}
+.pile.shift li{border-left:4px solid var(--orange-brand)}
+.bet{border:1px solid var(--rule)}
+.bet:hover{border-color:var(--ink)}
+.bet .fav,.bet[aria-expanded="true"] .fav{font-family:var(--body); font-weight:700; font-size:12px; letter-spacing:.04em; text-transform:uppercase; transform:none; background:var(--orange-brand); color:#fff; border-radius:999px; padding:3px 9px}
+.bet-detail{border:1px solid var(--rule); border-radius:var(--r-small); box-shadow:var(--lift)}
+.specials li{border-top:1px solid var(--rule)}
+.specials li:last-child{border-bottom:1px solid var(--rule)}
+details.sources{border:1px solid var(--rule)}
+details.sources summary{font-family:var(--display); font-weight:600; font-size:21px}
+.why{font-family:var(--display); font-style:italic; border-bottom:1px dotted var(--carbon)}
+.why::before{content:""}
+.why[aria-expanded="true"]{background:var(--carbon-soft)}
+.slip{font-family:var(--display); font-style:italic; font-size:17px; border-left:2px solid var(--slip-edge)}
+
+/* ============================================================
+   Lighter and finer: headings at 400, small-caps labels,
+   a contents page set like a fine-dining menu, a progress rail.
+============================================================= */
+.open h1,.a-head h2,.s-title,.city-h,.sub-title,.mala-title,.facet h3,.mention h3,.doc h3,.reel-card h3,.bet-detail h4,.pile h4{font-weight:400}
+.open{padding:56px 0 10px}
+.open h1{letter-spacing:-.025em}
+.open .lede{font-size:20px; color:var(--ink-soft); max-width:34ch}
+.a-head h2{display:block; letter-spacing:-.02em}
+.a-head h2 .n0{display:block; background:none; padding:0; margin:0 0 12px; border-radius:0; font-family:var(--body); font-size:12px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--green-ink)}
+.a-head h2 .n0::before{content:"Answer "}
+.a-head .short{color:var(--ink-soft)}
+.answer{padding-top:76px}
+
+/* top bar: name, where you are, the notes switch */
+.bar{background:rgba(255,255,255,.9); border-bottom:1px solid var(--rule)}
+.bar .wrap{justify-content:space-between; height:58px}
+.bar .me{font-weight:600; font-size:19px}
+.bar-now{flex:1; text-align:center; font-family:var(--display); font-style:italic; font-size:16px; color:var(--ink-soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.bar-prog{position:absolute; left:0; right:0; bottom:-1px; height:2px}
+.bar-prog i{display:block; height:100%; width:0; background:var(--green-brand)}
+@media (min-width:1240px){ .bar-now{visibility:hidden} }
+.switch{border:1px solid var(--rule); font-weight:500; font-size:14px; padding:4px 13px 4px 5px}
+.switch .knob{width:34px; height:19px}
+.switch .knob::after{width:13px; height:13px}
+.switch[aria-checked="true"] .knob::after{transform:translateX(15px)}
+.switch.big{font-size:15px; padding:6px 16px 6px 6px; border-color:var(--ink)}
+.switch.big .knob{width:40px; height:22px}
+.switch.big .knob::after{width:16px; height:16px}
+.switch.big[aria-checked="true"] .knob::after{transform:translateX(18px)}
+
+/* the note strip */
+.safety{background:var(--page); border-bottom:1px solid var(--rule); font-size:14.5px; color:var(--ink-soft); padding:10px 0; text-align:center}
+.safety b{font-family:var(--body); font-size:11.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--green-ink); margin-right:6px}
+
+/* contents, set like a menu */
+.toc{position:relative; max-width:780px; margin:8px 0 30px; padding:38px 46px 30px; border:1px solid var(--ink); background:var(--page)}
+.toc::before{content:""; position:absolute; inset:6px; border:1px solid var(--rule); pointer-events:none}
+.toc .eyebrow{display:flex; align-items:center; gap:16px; margin:0 0 20px; font-family:var(--body); font-size:12px; font-weight:700; letter-spacing:.28em; text-transform:uppercase; color:var(--green-ink)}
+.toc .eyebrow::before,.toc .eyebrow::after{content:""; flex:1; height:1px; background:var(--rule)}
+.toc ol{list-style:none; margin:0; padding:0}
+.toc li a{position:relative; z-index:1; display:grid; grid-template-columns:40px auto 1fr auto; align-items:start; gap:0 14px; padding:13px 0; text-decoration:none; color:var(--ink)}
+.toc li a:hover{background:none}
+.toc li a:hover b{color:var(--green-ink)}
+.toc li a:hover .toc-dots{border-color:var(--green-brand)}
+.toc-n{font-family:var(--display); font-style:italic; font-size:26px; line-height:1.1; color:var(--green-ink)}
+.toc-t b{display:block; font-family:var(--display); font-weight:400; font-size:23px; line-height:1.2; letter-spacing:-.01em; transition:color .2s}
+.toc-t i{display:block; margin-top:2px; font-size:14.5px; color:var(--ink-soft)}
+.toc-dots{margin-top:19px; border-bottom:1px dotted #a9aca6; min-width:24px; transition:border-color .2s}
+.toc-r{margin-top:9px; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); white-space:nowrap}
+.toc-more{margin-top:12px !important; padding-top:10px !important; border-top:1px solid var(--rule) !important}
+.toc-more .toc-n{font-style:normal; font-size:13px; line-height:2.2; color:var(--orange-brand)}
+.toc-more .toc-t b{font-size:19px}
+@media (max-width:760px){
+  .toc{padding:28px 20px 20px}
+  .toc li a{grid-template-columns:30px 1fr auto}
+  .toc-dots{display:none}
+  .toc-t b{font-size:20px}
+  .toc-r{font-size:11px; letter-spacing:.08em}
+}
+
+/* the progress rail, in the left margin */
+.rail{position:fixed; z-index:15; top:50%; transform:translateY(-50%); left:max(16px, calc((100vw - 1140px)/2 - 30px)); display:flex; flex-direction:column; gap:20px; opacity:0; pointer-events:none; transition:opacity .35s}
+.rail.show{opacity:1; pointer-events:auto}
+.rail-line{position:absolute; left:13px; top:14px; bottom:14px; width:1px; background:var(--rule)}
+.rail-line i{display:block; width:100%; height:0; background:var(--green-brand)}
+.rail a{position:relative; display:flex; align-items:center; text-decoration:none}
+.rail a:hover{background:none}
+.rail .dot{position:relative; width:27px; height:27px; border-radius:50%; border:1px solid var(--steel); background:var(--page); display:grid; place-items:center; font-family:var(--display); font-style:italic; font-size:14px; line-height:1; color:var(--ink-soft); transition:background .25s, border-color .25s, color .25s, transform .25s}
+.rail a.done .dot{border-color:var(--green-brand); color:var(--green-ink)}
+.rail a.on .dot{background:var(--green-brand); border-color:var(--green-brand); color:var(--ink); transform:scale(1.12)}
+.rail .lab{position:absolute; left:38px; white-space:nowrap; font-family:var(--display); font-style:italic; font-size:15px; color:var(--ink); background:rgba(255,255,255,.97); padding:3px 11px; border-radius:999px; box-shadow:var(--lift); opacity:0; transform:translateX(-4px); transition:opacity .2s, transform .2s; pointer-events:none}
+.rail a:hover .lab,.rail a:focus-visible .lab{opacity:1; transform:none}
+@media (min-width:1560px){
+  .rail .lab{left:auto; right:40px; box-shadow:none; background:none; padding:0; color:var(--ink-soft); transform:translateX(4px)}
+  .rail a.on .lab{opacity:1; transform:none; color:var(--ink)}
+}
+@media (max-width:1239px){ .rail{display:none} }
+@media print{ .rail,.bar{display:none} }
+.bar{background:rgba(255,255,255,.97)}
+.bet b{line-height:1.15}
+@media (max-width:760px){ .safety{font-size:13.5px; text-align:left} }
+
+/* video scripts (working drafts, remove with the block) */
+.vscripts{margin-top:56px; padding-top:28px; border-top:1px solid var(--rule)}
+.vscripts .eyebrow{font-family:var(--body); font-size:12px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--carbon); margin:0 0 8px}
+.vtabs{display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 6px}
+.vtabs button{border:1px solid var(--rule); background:var(--page); border-radius:999px; padding:7px 16px; font-weight:500; font-size:15px}
+.vtabs button[aria-selected="true"]{background:var(--ink); color:#fff; border-color:var(--ink)}
+.vmeta{font-size:15px; color:var(--ink-soft); margin:10px 0 6px}
+.cue-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; margin-top:14px}
+.cue-card{position:relative; background:var(--page); border:1.5px solid var(--ink); border-radius:10px; padding:16px 16px 12px; box-shadow:3px 3px 0 var(--rule)}
+.cue-n{position:absolute; top:10px; right:12px; font-size:13px; font-weight:700; color:var(--ink-soft)}
+.cue-card .cue{display:block; font-family:var(--display); font-size:22px; line-height:1.15; margin:0 22px 8px 0}
+.cue-card ul{margin:0 0 10px; padding-left:18px; font-size:15.5px; line-height:1.45}
+.cue-card li{margin:2px 0}
+.cue-card .vwhy{font-size:16px !important; line-height:1.25; margin:0; padding-left:10px}
+.vrow{display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:0 36px; padding:14px 0; border-top:1px solid var(--rule)}
+.vrow .say{font-size:18.5px; line-height:1.55}
+.vrow .cut{display:block; font-size:14.5px; color:var(--ink-soft); margin-top:6px}
+.vrow .cut::before{content:"Cutaway: "; font-weight:700}
+.vrow .vwhy{font-family:var(--display); font-style:italic; font-size:16px; line-height:1.45; color:var(--carbon); border-left:2px solid var(--carbon); padding-left:14px}
+.ptag{font-family:var(--body); font-style:normal; font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; background:var(--carbon-soft); color:var(--carbon); padding:2px 7px; border-radius:999px; vertical-align:2px}
+@media (max-width:860px){ .vrow{grid-template-columns:1fr} .vrow .vwhy{margin-top:8px} }
+
+.hook-tag{display:block; margin-top:6px; font-family:var(--body); font-size:10.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--green-ink)}
+
+/* handwriting notes in Dineout green ink; line art */
+:root{ --hand:"Caveat","Bradley Hand","Segoe Print",cursive; --carbon:#0a6146; --carbon-soft:#e6f3ec; --slip:#eef7f2; --slip-edge:#9fd3bd }
+.n,.vrow .vwhy,.slip,.why,.hand,.game-out,.chart-note,.verdict,footer .sign{font-family:var(--hand); font-style:normal; font-weight:500}
+.n{font-size:19px; line-height:1.18; color:var(--carbon); border-left:2px solid #9fd3bd}
+.n .src{font-family:var(--body); font-size:13px; color:#4f7d6c}
+.n a{color:var(--carbon)}
+.vrow .vwhy{font-size:19px; line-height:1.18; color:var(--carbon); border-left:2px solid #9fd3bd}
+.slip{font-size:21px; line-height:1.3}
+.why{font-size:1.15em}
+.game-out,.chart-note{font-size:21px; color:var(--carbon)}
+.verdict{font-size:24px}
+footer .sign{font-size:30px; color:var(--carbon)}
+.bet-detail dt, details.sources h5, .vscripts .eyebrow{color:var(--carbon)}
+.switch[aria-checked="true"]{background:var(--carbon-soft); border-color:var(--carbon); color:var(--carbon)}
+.switch[aria-checked="true"] .knob{background:var(--carbon)}
+.art{display:block; width:150px; height:auto; margin:0 0 0 auto; fill:none; stroke:var(--ink); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; opacity:.85}
+.art .o{stroke:var(--orange-brand)}
+.art circle{fill:var(--ink); stroke:none}
+.art circle.o{fill:none; stroke:var(--orange-brand)}
+.a-head{align-items:center}
+.hero{display:grid; grid-template-columns:1fr auto; align-items:end; gap:24px}
+.hero-art{width:190px; margin-bottom:6px}
+.photo-slot{margin:22px 0 0; max-width:420px}
+@media (max-width:1060px){ .a-head .art{display:none} .hero{grid-template-columns:1fr} .hero-art{display:none} }
+
+/* the switch knob is an egg that sits on the track; notes on = fried, sunny side up, in a dark pan */
+.bar .switch{padding:4px 13px 4px 7px; gap:11px}
+.bar .switch .knob{width:60px; height:15px; overflow:visible}
+.bar .switch .knob::after{
+  top:-5px; left:-2px; width:19px; height:25px; transform:none;
+  background:radial-gradient(ellipse at 36% 28%, #fffdf7 0 16%, #f4e7cf 52%, #dcc39a 100%);
+  border-radius:50% 50% 50% 50% / 62% 62% 38% 38%;
+  box-shadow:0 1px 2px rgba(0,0,0,.3), inset -2px -3px 4px rgba(150,110,60,.18);
+  transition:transform .32s cubic-bezier(.3,1.35,.5,1), width .28s, height .28s, top .28s, border-radius .28s, background .1s .14s, box-shadow .2s;
+}
+.bar .switch[aria-checked="true"] .knob{background:#2b2b2b}
+.bar .switch[aria-checked="true"] .knob::after{
+  top:-6px; width:29px; height:27px; transform:translateX(33px) rotate(-8deg);
+  background:radial-gradient(circle at 47% 50%, #ffd23f 0 19%, #f2a900 25%, #fffdf8 27%);
+  border-radius:46% 54% 38% 62% / 56% 40% 60% 44%;
+  box-shadow:0 1px 3px rgba(0,0,0,.4), inset 0 -2px 3px rgba(0,0,0,.06);
+}
+@media (max-width:640px){
+  .bar .switch{padding:3px 10px 3px 6px}
+  .bar .switch .knob{width:46px; height:13px}
+  .bar .switch .knob::after{top:-4px; width:16px; height:21px}
+  .bar .switch[aria-checked="true"] .knob::after{top:-5px; width:24px; height:23px; transform:translateX(23px) rotate(-8deg)}
+}
+@media (prefers-reduced-motion: reduce){ .switch .knob::after{transition:none !important} }
+
+/* steam over the hero bowl */
+.hero-art .steam path{stroke:var(--ink-soft); stroke-width:1.6; opacity:0; stroke-dasharray:40; stroke-dashoffset:40}
+.hero-art .steam path:nth-child(2){animation-delay:.25s}
+.hero-art .steam path:nth-child(3){animation-delay:.5s}
+.hero-art .steam path{animation:steam 2.6s ease-out .6s 1 both}
+.hero-art:hover .steam path{animation-name:steam2}
+@keyframes steam{0%{opacity:0; stroke-dashoffset:40; transform:translateY(6px)} 35%{opacity:.7} 100%{opacity:0; stroke-dashoffset:0; transform:translateY(-6px)}}
+@keyframes steam2{0%{opacity:0; stroke-dashoffset:40; transform:translateY(6px)} 35%{opacity:.7} 100%{opacity:0; stroke-dashoffset:0; transform:translateY(-6px)}}
+/* the reading bar fills like decoction, darkest where you started */
+.bar-prog{height:3px; bottom:-2px}
+.bar-prog i{position:relative; background:linear-gradient(90deg,#2e1b0e,#6b4226 55%,#b0835a); border-radius:0 2px 2px 0}
+.bar-prog i::after{content:""; position:absolute; right:-2px; top:1px; width:5px; height:6px; border-radius:50% 50% 50% 50% / 40% 40% 60% 60%; background:#6b4226; opacity:.9}
+/* a tumbler pours into a dabara when you reach the end */
+.pour{display:inline-block; width:58px; height:auto; vertical-align:-14px; margin-left:6px; fill:none; stroke:var(--ink); stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.pour .tumbler{transform-box:view-box; transform-origin:44px 20px; transition:transform .6s ease}
+.pour .stream{stroke:#6b4226; stroke-width:2.4; stroke-dasharray:26; stroke-dashoffset:26; transition:stroke-dashoffset .7s ease .55s}
+.pour.poured .tumbler{transform:rotate(-60deg)}
+.pour.poured .stream{stroke-dashoffset:0}
+@media (prefers-reduced-motion: reduce){ .hero-art .steam path{animation:none} .pour .tumbler{transform:rotate(-60deg); transition:none} .pour .stream{stroke-dashoffset:0; transition:none} }
+
+/* ---------- motion: sections arrive like courses ---------- */
+.answer{position:relative}
+.js-motion .answer{border-top-color:transparent}
+.js-motion .answer:not(:first-of-type)::before{content:""; position:absolute; left:0; right:0; top:-1px; height:1px; background:var(--rule); transform:scaleX(0); transform-origin:left; transition:transform 1.1s cubic-bezier(.6,0,.2,1)}
+.js-motion .answer.arrived::before{transform:scaleX(1)}
+.js-motion .a-head .n0,.js-motion .a-head h2,.js-motion .a-head .short{opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .8s cubic-bezier(.2,.7,.2,1)}
+.js-motion .a-head h2{clip-path:inset(0 0 100% 0); transition:opacity .7s ease .12s, transform .8s cubic-bezier(.2,.7,.2,1) .12s, clip-path .8s cubic-bezier(.2,.7,.2,1) .12s}
+.js-motion .a-head .short{transition-delay:.3s}
+.js-motion .arrived .a-head .n0,.js-motion .arrived .a-head h2,.js-motion .arrived .a-head .short{opacity:1; transform:none; clip-path:inset(-10% -10% -20% -10%)}
+.js-motion .a-head .art path{stroke-dasharray:1; stroke-dashoffset:1; transition:stroke-dashoffset 1.4s cubic-bezier(.4,0,.2,1) .35s}
+.js-motion .a-head .art circle{opacity:0; transition:opacity .4s ease 1.3s}
+.js-motion .arrived .a-head .art path{stroke-dashoffset:0}
+.js-motion .arrived .a-head .art circle{opacity:1}
+.js-motion .rv{opacity:0; transform:translateY(18px); transition:opacity .65s ease, transform .75s cubic-bezier(.2,.7,.2,1)}
+.js-motion .rv.in{opacity:1; transform:none}
+/* answer 3: the red pen does its work as you arrive */
+.js-motion .doc del{text-decoration:none; background-image:linear-gradient(var(--redpen),var(--redpen)),linear-gradient(var(--redpen-soft),var(--redpen-soft)); background-repeat:no-repeat; background-position:0 58%,0 0; background-size:0% 2px,0% 100%; -webkit-box-decoration-break:slice; box-decoration-break:slice; transition:background-size .55s cubic-bezier(.5,0,.3,1)}
+.js-motion .doc.inked del{background-size:100% 2px,100% 100%}
+.js-motion .doc ins{background-image:linear-gradient(#e6f4ec,#e6f4ec); background-color:transparent; background-repeat:no-repeat; background-size:0% 100%; transition:background-size .5s ease}
+.js-motion .doc.inked ins{background-size:100% 100%}
+.js-motion .doc.clean ins{background-image:none}
+/* city numbers count up */
+.city-card .big-num{font-variant-numeric:tabular-nums}
+/* story polls fill like a cup */
+.quiz button{background-image:linear-gradient(var(--marker-soft),var(--marker-soft)); background-repeat:no-repeat; background-position:bottom; background-size:100% 0%; transition:background-size .55s cubic-bezier(.3,.8,.3,1), border-color .2s}
+.quiz button[aria-pressed="true"]{background-color:var(--page); background-size:100% 100%}
+/* the cloche lifts */
+.open-extras{display:inline-flex; align-items:center; gap:12px}
+.cloche{width:34px; height:auto; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; overflow:visible}
+.cloche .lid{transform-box:view-box; transform-origin:33px 21px; transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.cloche .whiff{opacity:0; transition:opacity .3s ease .25s}
+.open-extras:hover .cloche .lid{transform:rotate(-8deg) translateY(-1px)}
+.open-extras[aria-expanded="true"] .cloche .lid{transform:translate(4px,-7px) rotate(24deg)}
+.open-extras[aria-expanded="true"] .cloche .whiff{opacity:1}
+@media (prefers-reduced-motion: reduce){
+  .js-motion .rv,.js-motion .a-head .n0,.js-motion .a-head h2,.js-motion .a-head .short{opacity:1 !important; transform:none !important; clip-path:none !important; transition:none !important}
+  .js-motion .a-head .art path{stroke-dashoffset:0 !important; transition:none !important}
+  .js-motion .a-head .art circle{opacity:1 !important}
+  .js-motion .answer::before{transform:scaleX(1) !important; transition:none !important}
+  .js-motion .doc del{background-size:100% 2px,100% 100% !important; transition:none !important}
+  .js-motion .doc ins{background-size:100% 100% !important; transition:none !important}
+  .quiz button,.cloche .lid{transition:none !important}
+}
+
+/* ---------- answer 1: visual direction boxes, always-on loops ---------- */
+.vbox{display:grid; grid-template-columns:minmax(0,190px) minmax(0,1fr); gap:28px; align-items:start; margin:26px 0 8px; padding:22px; border:1px solid var(--rule); border-radius:14px; background:var(--paper, #fff)}
+.vbox .vh{display:block; font-family:var(--display); font-size:19px; margin:0 0 6px}
+.vbox .vtext p{margin:0 0 16px; font-size:16.5px}
+.vbox ul{margin:0; padding-left:18px; font-size:15.5px}
+.vbox li{margin:0 0 8px}
+.phone{width:100%; max-width:190px; aspect-ratio:9/16; border-radius:26px; padding:7px; background:#141210; box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.screen{position:relative; width:100%; height:100%; border-radius:20px; overflow:hidden}
+.scene-buco{background:radial-gradient(120% 80% at 30% 20%, #6a3b22, #2a1710 70%)}
+.scene-mala{background:radial-gradient(120% 80% at 70% 20%, #5b1513, #1c0b0a 70%)}
+.screen svg{position:absolute; inset:0; width:100%; height:100%; fill:none; stroke:rgba(255,240,220,.75); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.super{position:absolute; left:10px; right:10px; bottom:18px; text-align:center; color:#fff; font:700 15px/1.2 var(--body); text-shadow:0 1px 8px rgba(0,0,0,.6); opacity:0}
+.super.on{animation:superIn 2.4s ease both}
+@keyframes superIn{0%{opacity:0; transform:translateY(8px) scale(.96)} 12%{opacity:1; transform:none} 82%{opacity:1; transform:none} 100%{opacity:0; transform:translateY(-6px)}}
+.drip .drop{fill:#c8873f; stroke:none; animation:drop 1.8s cubic-bezier(.5,0,1,1) infinite}
+.drip .d2{animation-delay:.6s}.drip .d3{animation-delay:1.2s}
+@keyframes drop{0%{transform:translateY(0); opacity:0} 10%{opacity:1} 90%{transform:translateY(54px); opacity:1} 100%{transform:translateY(56px); opacity:0}}
+.drip .ripple{stroke:#c8873f; transform-box:fill-box; transform-origin:center; animation:ripple 1.8s ease-out infinite .6s}
+@keyframes ripple{0%,40%{transform:scale(.3); opacity:0} 55%{opacity:.9} 100%{transform:scale(1.2); opacity:0}}
+.drip .waft{stroke:rgba(255,240,220,.5); animation:waft 3.2s ease-in-out infinite}
+@keyframes waft{0%{transform:translateY(4px); opacity:0} 40%{opacity:.8} 100%{transform:translateY(-10px); opacity:0}}
+.tingle .chilli{fill:#d8342a; stroke:#ff8a6a; transform-box:fill-box; transform-origin:30% 20%; animation:shimmy 2.6s ease-in-out infinite}
+.tingle .stem{stroke:#5fa35a}
+@keyframes shimmy{0%,100%{transform:rotate(-4deg)} 50%{transform:rotate(5deg)}}
+.tingle .pepper circle{fill:#7a3a22; stroke:#e6a07a; stroke-width:1; transform-box:fill-box; transform-origin:center; animation:buzz .22s steps(2) infinite}
+.tingle .pepper circle:nth-child(2){animation-delay:.05s}.tingle .pepper circle:nth-child(3){animation-delay:.11s}.tingle .pepper circle:nth-child(4){animation-delay:.07s}
+@keyframes buzz{0%{transform:translate(0,0)} 50%{transform:translate(.9px,-.7px)} 100%{transform:translate(-.8px,.6px)}}
+.tingle .buzz{stroke:#ffd0b0; animation:flick .9s steps(2) infinite}
+@keyframes flick{0%{opacity:.9} 100%{opacity:.15}}
+#a1 .a-head .art .o{animation:waftArt 3.4s ease-in-out 2.2s infinite}
+@keyframes waftArt{0%,100%{transform:translateY(0); opacity:1} 50%{transform:translateY(-5px); opacity:.45}}
+.vo .cue{display:inline-block; font-style:italic; font-size:.85em; color:var(--ink-soft); margin:0 .25em}
+@media (max-width:640px){ .vbox{grid-template-columns:1fr; padding:16px} .phone{max-width:170px; margin:0 auto} }
+@media (prefers-reduced-motion: reduce){ .drip *, .tingle *, #a1 .a-head .art .o, .super.on{animation:none !important} .super{opacity:1} }
+
+@media (max-width:420px){ .bar .wrap{gap:8px} .bar .me{font-size:15px !important} .bar-links{gap:8px; font-size:12px} .bar .switch{padding:3px 8px 3px 6px; gap:7px} }
+
+/* ================= v5: food theme, framed shots, folds ================= */
+:root{ --noodle:#f2c14e; --noodle-dk:#d9a12a; --yolk:#f6a21a; --tape:rgba(255,216,77,.6); --tape2:rgba(241,188,203,.7) }
+/* framed screenshots, like prints taped into a cookbook */
+.shots{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px 26px; margin:34px 0 18px; align-items:start}
+.shots.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shot{position:relative; margin:30px 0 22px; background:#fff; padding:10px 10px 12px; border:1px solid var(--rule); border-radius:3px; box-shadow:0 1px 0 rgba(0,0,0,.03), 0 18px 34px -22px rgba(22,24,27,.55); transform:rotate(var(--tilt,-.8deg)); transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s}
+.shots .shot{margin:0}
+.shots .shot:nth-child(2){--tilt:1.1deg} .shots .shot:nth-child(3){--tilt:-.5deg}
+.shot.wide{--tilt:-.45deg}
+.shot:hover{transform:rotate(0) translateY(-4px); box-shadow:0 1px 0 rgba(0,0,0,.03), 0 26px 40px -24px rgba(22,24,27,.6)}
+.shot::before{content:""; position:absolute; z-index:2; top:-12px; left:50%; width:92px; height:24px; transform:translateX(-50%) rotate(-3deg); background:var(--tape); box-shadow:0 1px 2px rgba(0,0,0,.08); clip-path:polygon(3% 0,97% 4%,100% 50%,96% 100%,2% 96%,0 50%)}
+.shots .shot:nth-child(2)::before{background:var(--tape2); transform:translateX(-50%) rotate(4deg)}
+.shot a{display:block; background:none}
+.shot img{display:block; width:100%; height:auto; border-radius:2px; background:var(--desk)}
+.shot figcaption{font-family:var(--hand); font-size:17px; line-height:1.3; color:var(--ink-soft); margin:10px 2px 0}
+@media (max-width:640px){ .shots,.shots.three{grid-template-columns:1fr; gap:34px} .shot{--tilt:0deg} .shots .shot:nth-child(n){--tilt:0deg} }
+/* answer 2 */
+.kicker{font-family:var(--body); font-size:12px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--green-ink); margin:46px 0 12px}
+.essay p{font-size:19px; line-height:1.68; margin:0 0 20px}
+#a2 .dropcap::first-letter{float:left; font-family:var(--display); font-size:78px; line-height:.82; padding:8px 10px 0 0; color:var(--green-ink)}
+.sub-h{font-family:var(--display); font-size:30px; line-height:1.15; margin:54px 0 18px}
+.picks{display:grid; grid-template-columns:1fr; gap:16px}
+.pick{position:relative; border:1px solid var(--rule); border-radius:14px; padding:20px 22px 18px 74px; background:var(--page); transition:transform .3s, box-shadow .3s, border-color .3s}
+.pick:hover{transform:translateY(-2px); border-color:var(--noodle); box-shadow:0 14px 30px -22px rgba(22,24,27,.5)}
+.pick::before{content:""; position:absolute; left:20px; top:22px; width:36px; height:36px; background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%2316181b' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M5 20h30c0 9-7 14-15 14S5 29 5 20z'/%3E%3Cpath d='M9 20c2-3 4 3 6 0s4 3 6 0 4 3 6 0 4 3 6 0' stroke='%23d9a12a'/%3E%3Cpath d='M24 5l9 14M28 4l8 14'/%3E%3C/svg%3E")}
+.picks.reels .pick::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%2316181b' stroke-width='2' stroke-linecap='round'%3E%3Cellipse cx='20' cy='22' rx='12' ry='14'/%3E%3Ccircle cx='20' cy='24' r='6' fill='%23f6a21a' stroke='%23f6a21a'/%3E%3C/svg%3E")}
+.pick .fmt{display:inline-block; font-family:var(--body); font-size:11.5px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--green-ink)}
+.pick .views{font-family:var(--display); font-size:30px; line-height:1; margin-right:8px; color:var(--ink)}
+.pick h4{font-family:var(--display); font-size:22px; line-height:1.25; margin:6px 0 4px}
+.pick h4 a{text-decoration-color:var(--noodle)}
+.pick .meta{font-size:14.5px; color:var(--ink-soft); margin:0 0 8px}
+.pick p:last-child{margin:0; font-size:16.5px; line-height:1.55}
+#a2 .facet{margin-top:46px}
+@media (max-width:640px){ .pick{padding:18px 18px 16px 62px} .pick::before{left:14px; width:32px; height:32px} .essay p{font-size:18px} }
+
+.mention-lede{margin:54px 0 -8px; font-size:17.5px; color:var(--ink-soft)}
+/* the reading bar is a noodle, with chopsticks pulling it along */
+.bar-prog{height:10px; bottom:-9px; pointer-events:none}
+.bar-prog i{position:relative; height:10px; border-radius:0; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 10'%3E%3Cpath d='M0 5c3-4 9-4 12 0s9 4 12 0' fill='none' stroke='%23f2c14e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x 0 50%/24px 10px; animation:slurp .9s linear infinite}
+.bar-prog i::after{content:""; position:absolute; right:-16px; top:-14px; width:30px; height:30px; opacity:1; border-radius:0; background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none' stroke-linecap='round'%3E%3Cpath d='M6 26L24 3M11 28L28 7' stroke='%238a5a2b' stroke-width='2.6'/%3E%3C/svg%3E"); transform-origin:20% 90%; animation:pinch 1.6s ease-in-out infinite}
+@keyframes slurp{to{background-position:24px 50%}}
+.bar{overflow-x:clip} .bar-prog i{max-width:calc(100% - 16px)}
+
+/* the side rail: a noodle down the margin, an egg for where you are */
+.rail-line{width:2px; background:repeating-linear-gradient(to bottom, var(--rule) 0 4px, transparent 4px 8px)}
+.rail-line i{width:10px; margin-left:-4px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 24'%3E%3Cpath d='M5 0c-4 3-4 9 0 12s4 9 0 12' fill='none' stroke='%23f2c14e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") repeat-y 50% 0/10px 24px; animation:slurpY 1.2s linear infinite}
+@keyframes slurpY{to{background-position:50% 24px}}
+.rail .dot{width:34px; height:30px; border:0; border-radius:0; background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 30'%3E%3Cpath d='M17 2c6 0 9 3 12 5s5 6 3 10-1 8-6 10-9 2-13 1-9-3-10-7-2-8 1-12 7-7 13-7z' fill='%23fffdf6' stroke='%23e3d5b8' stroke-width='1.2'/%3E%3Ccircle cx='17' cy='15.5' r='7' fill='%23fbe8b8'/%3E%3Ccircle cx='14.6' cy='13' r='1.8' fill='%23fff' opacity='.7'/%3E%3C/svg%3E"); font-size:11.5px; font-weight:600; color:#7a5a1e; filter:drop-shadow(0 1px 1px rgba(0,0,0,.12)); transition:transform .3s}
+.rail-line{left:16px}
+.rail .dot,.rail a.on .dot,.rail a.done .dot{background-color:transparent; border:0; box-shadow:none}
+.rail .lab{left:44px}
+.rail a.done .dot{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 30'%3E%3Cpath d='M17 2c6 0 9 3 12 5s5 6 3 10-1 8-6 10-9 2-13 1-9-3-10-7-2-8 1-12 7-7 13-7z' fill='%23fffdf6' stroke='%23e3d5b8' stroke-width='1.2'/%3E%3Ccircle cx='17' cy='15.5' r='7' fill='%23f6b53a'/%3E%3Ccircle cx='14.6' cy='13' r='1.8' fill='%23fff' opacity='.7'/%3E%3C/svg%3E"); color:#5a3d0a}
+.rail a.on .dot{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 30'%3E%3Cpath d='M17 2c6 0 9 3 12 5s5 6 3 10-1 8-6 10-9 2-13 1-9-3-10-7-2-8 1-12 7-7 13-7z' fill='%23fffdf6' stroke='%23d9c49a' stroke-width='1.2'/%3E%3Ccircle cx='17' cy='15.5' r='7' fill='%23f39b12'/%3E%3Ccircle cx='14.6' cy='13' r='1.8' fill='%23fff' opacity='.7'/%3E%3C/svg%3E"); color:#4a2f05; transform:scale(1.3); animation:wobble 2.4s ease-in-out infinite}
+.rail a:hover .dot{transform:scale(1.15) rotate(-6deg)}
+@keyframes wobble{0%,100%{transform:scale(1.3) rotate(0)} 50%{transform:scale(1.36) rotate(-7deg)}}
+
+/* ambient motion that keeps the page alive */
+.a-head .art{animation:bob 5.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)} 50%{transform:translateY(-5px) rotate(-1.5deg)}}
+.hero-art .steam path{animation:steam 3s ease-out infinite}
+.hero-art .steam path:nth-child(2){animation-delay:1s} .hero-art .steam path:nth-child(3){animation-delay:2s}
+#a2 .a-head .art .o{animation:waftArt 3.4s ease-in-out 1.6s infinite}
+@media (prefers-reduced-motion: reduce){
+  .bar-prog i,.bar-prog i::after,.rail-line i,.rail a.on .dot,.a-head .art,.hero-art .steam path,.course-next .sticks,#a2 .a-head .art .o{animation:none !important}
+  .shot{transition:none} .course-in{animation:none !important}
+}
+
+/* one course at a time: each answer is served on its own */
+.course-off{display:none !important}
+header.open .cover-start{margin:40px 0 0}
+header.open{min-height:calc(100vh - 60px)}
+.course-in{animation:serve .7s cubic-bezier(.2,.75,.2,1) both}
+@keyframes serve{from{opacity:0; transform:translateY(26px)} to{opacity:1; transform:none}}
+.course-nav{display:grid; grid-template-columns:minmax(0,var(--main)); margin:64px 0 10px}
+.course-next{position:relative; display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:20px; width:100%; text-align:left; font:inherit; color:var(--ink); background:var(--page); border:1.5px solid var(--ink); border-radius:18px; padding:20px 24px; box-shadow:0 4px 0 var(--ink); cursor:pointer; transition:transform .15s, box-shadow .15s, background .2s}
+.course-next:hover{background:#fff8e3}
+.course-next:active{transform:translateY(4px); box-shadow:0 0 0 var(--ink)}
+.course-next svg{width:54px; height:44px; fill:none; stroke:var(--ink); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; overflow:visible}
+.course-next .noods{stroke:var(--noodle-dk)}
+.course-next .sticks{transform-origin:40px 6px; animation:pinch 1.8s ease-in-out infinite}
+.course-next .eb{display:block; font:700 11.5px/1 var(--body); letter-spacing:.2em; text-transform:uppercase; color:var(--green-ink); margin-bottom:8px}
+.course-next b{display:block; font-family:var(--display); font-weight:400; font-size:28px; line-height:1.1}
+.course-next i{display:block; font-size:15.5px; color:var(--ink-soft); margin-top:5px}
+.course-next .go{font:600 15px/1 var(--body); white-space:nowrap}
+.course-back{display:inline-block; margin:16px 0 0 4px; font-size:15px; color:var(--ink-soft); background:none; border:0; padding:0; cursor:pointer; text-decoration:underline; text-decoration-color:var(--rule); text-underline-offset:4px}
+.course-back:hover{color:var(--ink)}
+.extras-gate .course-back{color:#c9ccce}
+.why-blr .course-next{background:#fff}
+@keyframes pinch{0%,100%{transform:rotate(0)} 50%{transform:rotate(-9deg) translateY(-1px)}}
+@media (max-width:640px){ .course-next{grid-template-columns:auto 1fr; padding:18px} .course-next .go{display:none} .course-next b{font-size:23px} .course-next svg{width:44px} }
+@media print{ .course-off{display:block !important} .course-nav{display:none} }
+/* answer 2: the numbers up front */
+.stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px 26px; margin:4px 0 6px; padding:18px 0 4px; border-top:1px solid var(--rule)}
+.stats div{min-width:0}
+.stats b{display:block; font-family:var(--display); font-weight:400; font-size:44px; line-height:1; color:var(--ink)}
+.stats span{display:block; font-size:14px; color:var(--ink-soft); margin-top:6px}
+@media (max-width:640px){ .stats b{font-size:34px} .stats{grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 20px} }
+
+/* the numbers behind my answers */
+.proof-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-top:30px}
+.proof{background:#fff; border:1px solid var(--rule); border-radius:16px; padding:22px 22px 18px; display:flex; flex-direction:column}
+.proof .pn{font-family:var(--display); font-weight:400; font-size:46px; line-height:1; color:var(--ink)}
+.proof .pn small{font-size:20px; color:var(--ink-soft)}
+.proof h3{font-family:var(--body); font-size:15px; font-weight:700; line-height:1.35; margin:10px 0 8px}
+.proof p{font-size:15.5px; line-height:1.5; margin:0 0 14px}
+.proof .bk{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:auto}
+.proof .bk span{font:700 10.5px/1 var(--body); letter-spacing:.16em; text-transform:uppercase; color:var(--green-ink); margin-right:2px}
+.proof .backs{font-size:13px; line-height:1; padding:6px 10px; border-radius:999px; background:#fff8e3; border:1px solid var(--noodle); color:var(--ink); text-decoration:none}
+.proof .backs:hover{background:var(--noodle)}
+.proof .ps{font-size:12.5px; color:var(--ink-soft); margin:12px 0 0}
+@media (max-width:980px){ .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:640px){ .proof-grid{grid-template-columns:1fr} .proof .pn{font-size:40px} }
+
+/* v6: plain links, full-width answer 2, grids, highlighted toggle tip */
+.links{display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:14px}
+.links a{display:inline; border:0 !important; background:none !important; padding:0 !important; border-radius:0 !important; box-shadow:none !important; font-weight:500; font-size:16px; color:var(--ink); text-decoration:underline; text-decoration-color:var(--noodle); text-decoration-thickness:2px; text-underline-offset:4px}
+.links a::after{content:" ↗"; font-size:.85em; color:var(--ink-soft)}
+#a2 .r{display:block}
+#a2 .r > .m{max-width:none}
+#a2 > .wrap{max-width:880px}
+#a2 .course-nav{grid-template-columns:minmax(0,1fr)}
+.picks.grid3{grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}
+.picks.grid3 .pick{padding:62px 20px 18px; display:flex; flex-direction:column}
+.picks.grid3 .pick::before{left:20px; top:18px; width:32px; height:32px}
+.picks.grid3 .pick h4{font-size:20px}
+.picks.grid3 .pick p:last-child{font-size:15.5px}
+@media (max-width:900px){ .picks.grid3{grid-template-columns:1fr} }
+.howto-note mark{background:linear-gradient(transparent 38%, #ffe27a 38%, #ffe27a 88%, transparent 88%); color:var(--ink); padding:0 2px; font-size:17px}
+.after ul{margin:8px 0 0; padding-left:20px}
+.after li{margin:0 0 6px; font-size:16.5px; line-height:1.5}
+.cap p{margin:0 0 10px; font-size:16px; line-height:1.5}
+.cap p:last-child{margin-bottom:0}
+.verdict b{color:var(--ink)}
+.runtime{margin:10px 0 14px; font-size:16px; line-height:1.45; color:var(--ink-soft)}
+.runtime b{display:block; font-family:var(--display); font-size:22px; line-height:1; color:var(--ink); margin-bottom:6px}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <span class="me">Rrit Chakraborty</span>
+    <span class="bar-now" aria-hidden="true"></span>
+    <span class="bar-links"><a id="link-doc" href="#" aria-disabled="true">Google Doc</a><a id="link-drive" href="#" aria-disabled="true">Videos</a></span>
+    <button class="switch" role="switch" aria-checked="false" data-notes title="Shows my reasoning and sources in the margin"><span class="knob"></span><span><span class="lbl-full">My notes<span class="lbl-long"> &amp; sources</span></span><span class="lbl-short">Notes</span></span></button>
+  </div>
+  <div class="bar-prog" aria-hidden="true"><i></i></div>
+</div>
+
+<header class="open">
+  <div class="wrap">
+    <div class="hero"><h1>Content Lead, Bengaluru<br><em>assignment answers</em></h1><svg class="art hero-art" viewBox="0 0 160 160" aria-hidden="true"><path d="M24 92c8 32 30 46 56 46s48-14 56-46z"/><path d="M24 92h112"/><path d="M40 92c6-22 22-34 40-34s34 12 40 34" class="o"/><circle cx="62" cy="78" r="2"/><circle cx="80" cy="70" r="2"/><circle cx="96" cy="80" r="2"/><circle cx="72" cy="86" r="2"/><path d="M104 56c10-14 26-14 30-6-10 4-20 6-30 6zM104 56c6-2 14-2 22-4"/><g class="steam"><path d="M64 52c-5-6 5-10 0-16s5-10 0-16"/><path d="M80 46c-5-6 5-10 0-16s5-10 0-16"/><path d="M95 52c-5-6 5-10 0-16s5-10 0-16"/></g></svg></div>
+    <nav class="toc" aria-label="Contents">
+      <p class="eyebrow">Contents</p>
+      <ol class="toc-main">
+        <li><a href="#a1"><span class="toc-n">1</span><span class="toc-t"><b>A 2026 restaurant reel</b><i>Má Là Kitchen, with BuCo. as a café pick</i></span><span class="toc-dots"></span><span class="toc-r" data-read="a1"></span></a></li>
+        <li><a href="#a2"><span class="toc-n">2</span><span class="toc-t"><b>Favourite international food creator</b><i>Lisa Nguyen, with Vittles and Cake Zine as mentions</i></span><span class="toc-dots"></span><span class="toc-r" data-read="a2"></span></a></li>
+        <li><a href="#a3"><span class="toc-n">3</span><span class="toc-t"><b>Feedback on voiceover scripts</b><i>Izumi and The Dumpling Project, as tracked changes</i></span><span class="toc-dots"></span><span class="toc-r" data-read="a3"></span></a></li>
+        <li><a href="#a4"><span class="toc-n">4</span><span class="toc-t"><b>Video clips</b><i>A food myth, five bars, and Karnataka coffee</i></span><span class="toc-dots"></span><span class="toc-r">under 6 min</span></a></li>
+      </ol>
+      <ol class="toc-more">
+        <li><a href="#city"><span class="toc-n">✦</span><span class="toc-t"><b>Statistics guiding my answers</b><i>Six stats, and what each one backs</i></span><span class="toc-dots"></span><span class="toc-r" data-read="city"></span></a></li>
+        <li><a href="#extras"><span class="toc-n">✦</span><span class="toc-t"><b>Extra helpings</b><i>Optional: eight ideas for Dineout Bengaluru</i></span><span class="toc-dots"></span><span class="toc-r" data-read="extras"></span></a></li>
+        <li><a href="#sources"><span class="toc-n">§</span><span class="toc-t"><b>Sources</b><i>Every link behind the answers</i></span><span class="toc-dots"></span><span class="toc-r" data-read="sources"></span></a></li>
+      </ol>
+    </nav>
+    <p class="howto-note"><mark>Flip the <b>My notes &amp; sources</b> toggle at the top to see my reasoning and sources in the margin, next to the lines they refer to.</mark></p>
+    <div class="course-nav cover-start"></div>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Where you are">
+  <span class="rail-line"><i></i></span>
+  <a href="#a1" data-sec="a1"><span class="dot">1</span><span class="lab">The reel</span></a>
+  <a href="#a2" data-sec="a2"><span class="dot">2</span><span class="lab">The creator</span></a>
+  <a href="#a3" data-sec="a3"><span class="dot">3</span><span class="lab">Script notes</span></a>
+  <a href="#a4" data-sec="a4"><span class="dot">4</span><span class="lab">Videos</span></a>
+  <a href="#city" data-sec="city"><span class="dot">✦</span><span class="lab">Statistics</span></a>
+  <a href="#extras" data-sec="extras"><span class="dot">+</span><span class="lab">Extras</span></a>
+  <a href="#sources" data-sec="sources"><span class="dot">§</span><span class="lab">Sources</span></a>
+</nav>
+
+<main>
+
+<!-- =========================================================
+     1. THE REEL
+========================================================== -->
+<section class="answer" id="a1">
+  <div class="wrap">
+    <div class="a-head">
+      <div>
+        <h2><span class="n0">1</span> A 2026 restaurant reel</h2>
+        <p class="short">Má Là Kitchen, a Chengdu supper club that became a restaurant on 100 Feet Road this November.</p>
+      </div>
+      <svg class="art" viewBox="0 0 160 160" aria-hidden="true"><path d="M58 30c-6 8 6 12 0 20M78 26c-6 8 6 12 0 20M98 30c-6 8 6 12 0 20" class="o"/><path d="M50 62h60l-7 58c-1 6-6 10-12 10H69c-6 0-11-4-12-10z"/><path d="M53 80h54"/><path d="M26 118c0 14 24 24 54 24s54-10 54-24"/><path d="M26 118c0-7 10-12 24-15M134 118c0-7-10-12-24-15"/></svg>
+    </div>
+
+    <div class="main-answer">
+      <div class="r"><div class="m">
+        <p>District and Dineout both covered Má Là in its opening week, both with the founders on camera. As of 13 December, District's reel has about 102K views and Dineout's about 27.7K. The difference was <span class="hl">mostly the first three seconds.</span></p>
+        <ul class="take" style="margin:0 0 18px">
+          <li><span><b>District</b> opened on the supper club most people had missed out on: a second chance at something that used to be hard to get.</span></li>
+          <li><span><b>Dineout</b> opened on a mood line. Its strongest fact came eight seconds in, from the founders themselves: both are Stanford alumni who spent years in tech and finance before they started cooking.</span></li>
+        </ul>
+        <p>Bengaluru runs on tech jobs, so plenty of the people watching sit in the same kind of job. Two of their own now cooking Chengdu food is worth stopping for.</p>
+        <p>My reel puts both up front. It opens on who's cooking, then the secret address, which it holds until the last line.</p>
+      </div></div>
+      <div class="r"><div class="m"><div class="shots">
+        <figure class="shot"><a href="https://www.instagram.com/malakitchen_blr/" target="_blank" rel="noopener"><img src="images/mala-chengdu.webp" width="465" height="584" alt="A Má Là Kitchen poster in green and red: maps of Chengdu and Bengaluru, a pagoda and Vidhana Soudha, and the words A tale of two cities" loading="lazy"></a><figcaption>Their own post, on the two cities behind the food</figcaption></figure>
+        <figure class="shot"><a href="https://www.instagram.com/malakitchen_blr/" target="_blank" rel="noopener"><img src="images/mala-cocktail.webp" width="467" height="566" alt="A tall fluted glass of a cloudy white cocktail with a cracker perched on the rim" loading="lazy"></a><figcaption>From their feed: a drink with a cracker on the rim</figcaption></figure>
+      </div></div></div>
+      <div class="r"><div class="m"><p class="runtime"><b>The script</b>Voiceover, about 82 seconds at an easy pace. Dineout's 23 most recent reels ran a median of 77 seconds.</p></div></div>
+      <div class="script" data-script="a"></div>
+      <div class="r"><div class="m">
+        <div class="vbox">
+          <div class="phone" data-supers='["Two Stanford alumni,","years in tech and finance,","now cooking the food","of Bengaluru&#39;s sister city,","Chengdu.","For three years,","their address","was a well-kept secret,","shared only the day before","your visit.","Now it&#39;s finally open to all."]' aria-hidden="true">
+            <div class="screen scene-mala">
+              <svg viewBox="0 0 120 200" class="tingle"><path class="chilli" d="M40 70c14-6 34-2 44 14 8 13 6 30-4 44-6 8-12 6-10-2 4-14 2-28-10-38-6-5-14-8-20-10z"/><path class="stem" d="M40 70c-4-4-4-10 2-14"/><g class="pepper"><circle cx="34" cy="132" r="4"/><circle cx="50" cy="146" r="3.4"/><circle cx="28" cy="152" r="3.6"/><circle cx="86" cy="150" r="3.8"/><circle cx="72" cy="164" r="3.2"/></g><path class="buzz" d="M22 124l-6-3M24 116l-5-6M92 140l6-3M96 150l7 1"/></svg>
+              <span class="super"></span>
+            </div>
+          </div>
+          <div class="vtext">
+            <b class="vh">Visual direction</b>
+            <p>Open on Aditya and Dongli at their table as the Stanford line plays. Then a map, a pin on Chengdu and a pin on Bengaluru with a line between them. Then a phone: a message with an address, sent the day before and blurred out. Then the supper-club years, from old photos on their feed, and a dinner table of fourteen. Then the two of them on camera for their story. Save the doors of the new restaurant for the end, with the address unblurred on screen. Keep it quick until the food arrives, then slow right down for the douhua: a spoon breaking into the silken tofu and the chilli oil running into the gap.</p>
+            <p>The voiceover runs as captions, word for word, a short line at a time, like the phone on the left. Most people watch on mute.</p>
+          </div>
+        </div>
+      </div></div>
+      <div class="r"><div class="m">
+          <div class="cap"><b>Instagram caption</b>
+            <p>For three years, this Bengaluru address was a secret. Now it's finally open to all. 🌶️</p>
+            <p>Two Stanford alumni started Má Là Kitchen as an invite-only supper club in their flat, cooking the food of Chengdu, Bengaluru's sister city in China. Now it's a restaurant on 100 Feet Road.</p>
+            <p>Start with the garlic white pork, the dan dan noodles and the má là douhua.</p>
+            <p>📍 1st floor, Meenakshi Towers, 100 Feet Road, Indiranagar<br>💸 About ₹4,500 for two<br>🕖 Evenings only, so book ahead on Swiggy Dineout (link in bio)</p>
+            <p>Had the carrot and jalapeño cocktail? Hit or miss? 👇</p>
+          </div>
+          <div class="after"><b>Keeping the conversation going</b>
+            <ul>
+              <li>A week later, a Story that rounds up what people said in the comments, cocktail included.</li>
+              <li>A month in, a short follow-up reel on the dish most commenters told others to order.</li>
+              <li>A Stories Q&amp;A with the founders, built from the questions people left under the reel.</li>
+            </ul>
+          </div>
+      </div></div>
+    </div>
+
+    <div class="extra-mala">
+      <div class="r"><div class="m">
+        <h3 class="mala-title">And a café: BuCo.</h3>
+        <p>If I had to name a café that opened in 2026, one that might not count as a full-blown restaurant, it'd be BuCo., a Mangalorean café in Kodihalli that opened on 2 November. District has covered it. Dineout hasn't yet.</p>
+      </div>
+      <aside class="n">A Karnataka story: a Mangaluru café running on Chikmagalur coffee.</aside></div>
+      <div class="r"><div class="m"><div class="shots">
+        <figure class="shot"><a href="https://www.instagram.com/buco.blr/" target="_blank" rel="noopener"><img src="images/buco-facade.webp" width="465" height="578" alt="BuCo.'s red oxide building in Kodihalli, with its name painted in Kannada over the entrance" loading="lazy"></a><figcaption>The red oxide front, from @buco.blr</figcaption></figure>
+        <figure class="shot"><a href="https://www.instagram.com/buco.blr/" target="_blank" rel="noopener"><img src="images/buco-breakfast.webp" width="467" height="575" alt="Two hands holding a bowl of granola, dragon fruit and pomegranate under the words Breakfast at BuCo." loading="lazy"></a><figcaption>Breakfast from 8 am, as they announce it</figcaption></figure>
+      </div></div></div>
+      <div class="r"><div class="m"><p class="runtime"><b>The script</b>Voiceover, about 87 seconds at an easy pace.</p></div></div>
+      <div class="script" data-script="b"></div>
+      <div class="r"><div class="m">
+        <div class="vbox">
+          <div class="phone" data-supers='["Here&#39;s a new café in Bengaluru","with no espresso machine,","and it&#39;s on purpose.","The chef interned at Gaggan","in Bangkok"]' aria-hidden="true">
+            <div class="screen scene-buco">
+              <svg viewBox="0 0 120 200" class="drip"><path d="M38 34h44l-4 34H42z"/><path d="M34 34h52"/><path d="M44 68h32l-3 10H47z"/><circle class="drop d1" cx="60" cy="84" r="2.4"/><circle class="drop d2" cx="60" cy="84" r="2.4"/><circle class="drop d3" cx="60" cy="84" r="2.4"/><path d="M42 134h36l-4 46H46z"/><ellipse class="ripple" cx="60" cy="140" rx="12" ry="2.2"/><path class="waft" d="M56 128c-4-5 4-8 0-13M66 128c-4-5 4-8 0-13"/></svg>
+              <span class="super"></span>
+            </div>
+          </div>
+          <div class="vtext">
+            <b class="vh">Visual direction</b>
+            <p>Open on the steel filter dripping, where an espresso machine would be. Then shoot it the way the café feels at 8 am, handheld, close and warm: steam off the tumbler, the egg breaking into the brioche, people talking downstairs. The red oxide floor gives it its colour, so it needs no filter.</p>
+            <p>The voiceover runs as captions, word for word, a short line at a time, like the phone on the left. Most people watch on mute.</p>
+          </div>
+        </div>
+      </div></div>
+      <div class="r"><div class="m">
+          <div class="cap"><b>Instagram caption</b>
+            <p>A new café in Kodihalli with no espresso machine, on purpose. ☕</p>
+            <p>BuCo. pours filter coffee the darshini way, 80% coffee and 20% chicory, with beans from Melkodige Estate in Chikmagalur.</p>
+            <p>Get the Motte Bun and a Brown Girl.</p>
+            <p>📍 2953, 6th Cross Road, HAL 2nd Stage, Kodihalli<br>🕗 8 am to 9 pm, closed on Tuesdays<br>💸 About ₹1,500 for two<br>🔗 On Swiggy Dineout, link in bio</p>
+            <p>Who makes Bengaluru's best filter coffee? Tell us below. If we get enough names, we might just turn it into a series 👇</p>
+          </div>
+          <div class="after"><b>Keeping the conversation going</b>
+            <ul>
+              <li>Turn the answers into a series: one reel per most-named filter coffee, in the order the comments rank them.</li>
+              <li>A Stories poll that weekend, filter kaapi or flat white, with the result as the next reel's opening line.</li>
+              <li>If the comments push back on price or service, go back in a month and post the follow-up.</li>
+            </ul>
+          </div>
+      </div></div>
+    </div>
+
+    <div class="r"><div class="m">
+      <p style="margin-top:28px; font-size:17px; color:var(--ink-soft)">I considered three more. Two are at the Renaissance on Race Course Road, and I couldn't find a reel on either yet: Cooke Town, an Anglo-Indian kitchen with a mince-ball curry the menu calls Bad Word Curry, and Chor Bizarre, where the buffet is served out of a 1932 Morris 8.</p>
+      <p style="font-size:17px; color:var(--ink-soft)">The third was Le Petit Chef at Hilton Manyata, the 3D dinner show where a tiny animated chef cooks on your plate. It runs as a ticketed show from ₹4,599 a head, so I'd pitch it for Scenes.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- =========================================================
+     2. THE CREATOR
+========================================================== -->
+<section class="answer" id="a2">
+  <div class="wrap">
+    <div class="a-head"><div>
+      <h2><span class="n0">2</span> Favourite international food creator</h2>
+      <p class="short">Lisa Nguyen, a self-taught cook in Kansas City, who has spent six years making instant ramen worth watching from her own kitchen.</p>
+    </div><svg class="art" viewBox="0 0 160 160" aria-hidden="true"><path d="M26 80h108c0 30-24 50-54 50S26 110 26 80z"/><path d="M62 130h36"/><path d="M38 80c5-7 10 7 15 0s10 7 15 0 10 7 15 0 10 7 15 0 10 7 15 0" class="o"/><path d="M92 26l30 48M104 22l26 50"/><path d="M52 56c-5-7 5-11 0-18M68 52c-5-7 5-11 0-18" class="o"/></svg></div>
+    <div class="r"><div class="m"><div class="stats">
+      <div><b>5.45M</b><span>subscribers on YouTube</span></div>
+      <div><b>409K</b><span>followers on Instagram</span></div>
+      <div><b>61M</b><span>views on her biggest short</span></div>
+      <div><b>7</b><span>annual ramen challenges</span></div>
+    </div></div></div>
+
+
+    <div class="r"><div class="m">
+      
+      <div class="essay">
+        <p class="dropcap">This Halloween, a woman in Kansas City lowered bowls of instant ramen from her back patio to strangers on the pavement, in a pot on a string. Her friend Tyler sliced pork belly out of her smoker, her friend Sarah poured the hot water, and the hardest part, she said, was convincing people it was free. One passer-by called it the coolest thing they'd ever seen. She signed off promising a better lowering apparatus next year. That was <a href="https://www.youtube.com/shorts/I70O4fPUtbE" target="_blank" rel="noopener">Day 1</a> of Lisa Nguyen's seventh annual 30-day instant ramen challenge, and it's the clip I'd show anyone who asks me what good food content looks like.</p>
+        </div>
+      <figure class="shot wide"><a href="https://www.instagram.com/its.lisanguyen/reels/" target="_blank" rel="noopener"><img src="images/lisa-grid2.webp" width="1000" height="465" alt="Three of Lisa Nguyen's recent reels: a tray of baked ramen with scallions, a table of sushi, dumplings and pork belly, and cheesy noodles lifted from a dish" loading="lazy"></a><figcaption>A few of her recent reels on Instagram, as they looked on 12 Dec</figcaption></figure>
+      <div class="essay">
+        <p>Lisa's bio calls her a professional amateur cook, and she means both halves. She grew up in Wichita, Kansas, filmed local restaurants for their social media around 2017, and then worked as a paralegal. A pizza video she shot in Kansas City did about <a href="https://www.thepitchkc.com/?p=916596" target="_blank" rel="noopener">14 million views on Facebook</a>, and in January 2019 she quit her job on Facebook money that covered roughly $400 a month of rent. She only properly <a href="https://tubefilter.com/2021/06/30/creators-on-the-rise-lisa-nguyen/" target="_blank" rel="noopener">learned to cook in 2020</a>, during the pandemic, and she learned on camera. Six years later there are about 2,900 videos on her YouTube channel. She never had a chef's reputation to protect, and that's where what I like most about her starts.</p>
+      </div>
+    </div></div>
+
+    <div class="r"><div class="m"><div class="essay">
+      <p>What I keep coming back to is how she handles getting it wrong. Most of us would quietly delete the bad take. Lisa puts it in the title. "<a href="https://www.youtube.com/shorts/KolvvxV4sJU" target="_blank" rel="noopener">Fried hot cheetos spring roll FAIL</a>" has 57 million views on YouTube, and "<a href="https://www.youtube.com/watch?v=X24y6qA4RBA" target="_blank" rel="noopener">I failed to make cake pops</a>" has 11 million. Then she goes one better. When a recipe flops during the ramen challenge, the retry gets half a day: Day 17.5, Day 18.5, Day 30.5. A mistake becomes its own episode, and people wait for it. Her <a href="https://www.instagram.com/its.lisanguyen/reel/DPVDnUwjU_v/" target="_blank" rel="noopener">Sous Vide Ramen Redo</a> opens on a viewer's comment that reads "I smell a half day coming." I revisited about 390 of her reels, back to autumn 2024, and <span class="hl">the most watched of the lot is a second attempt.</span></p>
+      <p>I think that works for a simple reason. Food online has got very good at looking finished, and finished food is hard to relate to. Lisa's kitchen looks lived in. A black cat sits on her shoulder while she bags noodles. She swore off one spicy chicken recipe because of its fumes, then came back to it later with an air fryer. When she <a href="https://www.youtube.com/watch?v=Wm-ZaF3pNig" target="_blank" rel="noopener">ordered Indian dishes</a> she'd never tried from Passage to India in Wichita, she happily admitted she wasn't sure what she was dipping the palak pakora in. Watching someone be a little bad at something, and keep going, is oddly calming. It makes cooking feel like something I'm allowed to try.</p>
+      <p>The way she films is the other half of why I watch. She narrates in a flat, low-key voice that never sounds too excited, and saves the joke for the last line. After a feed full of people gasping at every bite, it's calming to listen to, and it leaves the attention on the food. The look is just as plain: the camera stays tight on a wooden board or a bowl, with her hands in frame most of the time and her face mostly for the first bite.</p>
+    </div>
+      <figure class="shot wide"><a href="https://www.instagram.com/its.lisanguyen/reels/" target="_blank" rel="noopener"><img src="images/lisa-grid1.webp" width="1000" height="465" alt="Three more of her reels: instant ramen ground in a blender, smoked beef ribs on a board, and noodle batter piped into boiling water" loading="lazy"></a><figcaption>More from her feed, including ramen ground up in a blender</figcaption></figure>
+    </div></div>
+
+    <div class="r"><div class="m"><div class="essay">
+      <p>It helps that her subject costs almost nothing. Instant noodles are about the cheapest comfort food going, and <span class="hl"><a href="https://www.thestandard.com.hk/news/article/340748/Global-instant-noodle-demand-tops-124-billion-servings-China-and-Hong-Kong-lead" target="_blank" rel="noopener">India ate 9.6 billion servings</a> of them in 2025</span>, the third most in the world. Lisa never tries to sell a fancier noodle. She sells the idea that the packet already in your cupboard can be dinner, with an egg and whatever's left in the fridge. In 2025 she turned that into <a href="https://instantramen.com/" target="_blank" rel="noopener">InstantRamen.com</a>: more than 260 reviews, a ramen finder, and crowd ratings so her own taste doesn't get the final word. It's the same habit as the fail titles: she lets her audience check her work.</p>
+    </div>
+      <figure class="shot wide"><a href="https://instantramen.com/" target="_blank" rel="noopener"><img src="images/instantramen.webp" width="1000" height="480" alt="The InstantRamen.com homepage: a red hand-lettered logo, a Find your next ramen button, and a row of recent recipes" loading="lazy"></a><figcaption>InstantRamen.com: 260+ reviews you can search by spice, brand and noodle</figcaption></figure>
+    </div></div>
+
+    <div class="r"><div class="m"><div class="essay">
+      <p>Why does she stand out in a feed full of people cooking? Rules. She's made one cheap thing her subject for six years, and her audience knows how her year works: thirty days of ramen, half days for retries, and an annual reminder that people in Kansas eat chili with cinnamon rolls, which 17,000 people argue about in the comments every time. Being hugely famous hasn't made her any less down to earth.</p>
+      <p>Lisa shows her working, and I trust her content because of it.</p>
+    </div></div></div>
+
+    <div class="r"><div class="m">
+      <h3 class="sub-h">Three videos that show her range</h3>
+      <div class="picks grid3">
+        <article class="pick"><span class="fmt">The redo</span>
+          <h4><a href="https://www.youtube.com/shorts/d5-0WuSOPbg" target="_blank" rel="noopener">The spicy chicken I said I would never make again</a></h4>
+          <p class="meta">YouTube Short · 1:23 · July 2022 · <b>12.7M views</b></p>
+          <p>She retries a recipe she'd sworn off, air-frying it this time. Owning the earlier disaster is the hook, and the fix is useful.</p></article>
+        <article class="pick"><span class="fmt">The giveaway</span>
+          <h4><a href="https://www.youtube.com/shorts/I70O4fPUtbE" target="_blank" rel="noopener">Giving out free ramen on Halloween (1/30)</a></h4>
+          <p class="meta">YouTube Short · 1:11 · November 2026 · <b>652K views</b></p>
+          <p>Day 1 of this year's challenge: free ramen lowered to strangers in a pot on a string. Their reactions carry it, and she stays in the background.</p></article>
+        <article class="pick"><span class="fmt">The family cook-along</span>
+          <h4><a href="https://www.youtube.com/watch?v=z6ObYEfomRI" target="_blank" rel="noopener">I made Mac &amp; Cheese with my niece</a></h4>
+          <p class="meta">YouTube · 4:12 · April 2022 · <b>6.3M views</b></p>
+          <p>She cooks from scratch with her niece and lets a child's taste decide. Leaving the giggles in makes it feel like a home video.</p></article>
+      </div>
+
+      <h3 class="sub-h">Her three most-watched reels since 2024, and why they worked</h3>
+      <div class="picks reels grid3">
+        <article class="pick"><span class="views" data-views="12.3M">12.3M</span><span class="fmt">views · Oct 2025</span>
+          <h4><a href="https://www.instagram.com/its.lisanguyen/reel/DPVDnUwjU_v/" target="_blank" rel="noopener">Sous Vide Ramen Redo (18.5/30)</a></h4>
+          <p>Her most-watched reel since autumn 2024. The first frame is a viewer's comment predicting the redo, so the payoff is promised before she's said a word, and regulars get to feel they were right.</p></article>
+        <article class="pick"><span class="views">10.8M</span><span class="fmt">views · Oct 2025</span>
+          <h4><a href="https://www.instagram.com/its.lisanguyen/reel/DPRoJxFjY6h/" target="_blank" rel="noopener">Marinated Cubed Egg Experiment</a></h4>
+          <p>One gadget, one question (can you make an egg a cube?), and a close-up of the jammy yolk when she cuts it open. The comments keep asking why anyone would want a cube egg, which is the point.</p></article>
+        <article class="pick"><span class="views">10M</span><span class="fmt">views · 17.4K comments · Nov 2024</span>
+          <h4><a href="https://www.instagram.com/its.lisanguyen/reel/DCvReN5N_5D/" target="_blank" rel="noopener">Annual Cinnamon Roll &amp; Chili Reminder</a></h4>
+          <p>Ten seconds, no words: chili spooned over a cinnamon roll, a school-lunch pairing across Kansas, Nebraska and Iowa that horrifies everyone else. The word "annual" makes it a ritual people wait for.</p></article>
+      </div>
+
+      <div class="facet"><h3>What I'd take for Dineout Bengaluru: things people come back for</h3>
+        <p>Lisa's real trick is repeatability. Her audience knows what's coming and roughly when: the challenge every autumn, the half days when something fails, and a chili reminder she bills as annual. Streaming took most of that away from us. Very little arrives at a fixed time any more, so a series that comes back on schedule brings back the waiting, and after a couple of years the waiting turns into a tradition.</p>
+        <p>Dineout already does this. Being Bangalorean, its guest-led series, made up 14% of its reels until it stopped in November. That was the month the feed's median fell to 43K, and reels about old places dropped from 15% to 3% at the same time. One month is too little to prove anything, but it's the first thing I'd bring back.</p>
+        <ul class="take">
+          <li><span><b>The half day.</b> When a Dineout reel gets something wrong, or a place it sent people to slips, it goes back and posts the .5. Owning a mistake on camera is content, and it's the kind people trust.</span></li>
+          <li><span><b>A fixed slot.</b> One series, on the same day at the same time every week, opening the same way each time. Being Bangalorean on Thursday evenings, say. After a few weeks people start checking for it.</span></li>
+          <li><span><b>Episodes that point to each other.</b> Each one ends on a line about the next, and Stories fill the days in between: a poll on what comes next, a clip from the shoot, a reminder the night before. Pinned to the profile as a series, so a newcomer can catch up from episode one.</span></li>
+          <li><span><b>One annual reminder.</b> Lisa's chili-and-cinnamon-roll reel works because it's a local habit that outsiders find strange, it lasts ten seconds, and it's billed as an annual return, so regulars wait for it and newcomers argue with it. Bengaluru's version could be ragi mudde: the same week every year, ten seconds of someone eating it the traditional way, swallowed without chewing. Newcomers tend to be alarmed, and locals love explaining it.</span></li>
+        </ul>
+      </div>
+      <div class="links">
+        <a href="https://www.youtube.com/@LisaNguyen" target="_blank" rel="noopener">Lisa Nguyen on YouTube</a>
+        <a href="https://www.instagram.com/its.lisanguyen/" target="_blank" rel="noopener">On Instagram</a>
+        <a href="https://instantramen.com/" target="_blank" rel="noopener">InstantRamen.com</a>
+      </div>
+      <p class="mention-lede">Two more I love. They're mentions here because most of what they publish sits behind a paywall or only exists in print.</p>
+      <div class="mention">
+        <h3>Special mention: Vittles, for the words and pictures</h3>
+        <p>Jonathan Nunn's London food newsletter, started in 2020. It writes about the people behind London's food, from the cooks to the shopkeepers, and it's funny while it does it. A recent headline: "A Mock Turtle, A Scotch Woodcock and A Bath Chap Walk Into A Bar." Its issue on influencers put a gravestone for food writing on the cover. The illustrations are as much a reason to open it as the writing.</p>
+        <figure class="shot wide"><a href="https://www.vittlesmagazine.com/" target="_blank" rel="noopener"><img src="images/vittles-home.webp" width="1000" height="468" alt="The Vittles homepage: a pie on a plate, a black and white photo of a gravestone reading Food Writing, and a bright illustration of a phone at a restaurant table" loading="lazy"></a><figcaption>The Vittles homepage, 12 Dec</figcaption></figure>
+        <p><b>What I'd take:</b> its Newcomer's Guide to London Food. Nearly half of Bengaluru moved here from somewhere else, and a guide written for them would be useful from their first week.</p>
+        <div class="links"><a href="https://www.vittlesmagazine.com/" target="_blank" rel="noopener">Vittles</a> <a href="https://www.vittlesmagazine.com/p/vittlesrestaurants" target="_blank" rel="noopener">Its restaurant guides</a></div>
+      </div>
+      <div class="mention">
+        <h3>Special mention: Cake Zine, for the look</h3>
+        <p>A literary print magazine from New York that looks at society through sweets. It's on its eighth volume, plus a special Steak Zine, and every issue dresses for its theme: Candy Land in pastel foil, Daily Bread in red and gold, and the newest, Spoiled Rotten, with a cover that looks like mould and a stained shirt to match. I like how much it gets out of one narrow subject.</p>
+        <figure class="shot wide"><a href="https://www.cakezine.com/" target="_blank" rel="noopener"><img src="images/cz-spoiled.webp" width="700" height="485" alt="The Spoiled Rotten cover, watercolour stains in grey and blue, next to a peach polo shirt stained to match" loading="lazy"></a><figcaption>Volume 8, Spoiled Rotten, and its shirt</figcaption></figure>
+        <div class="shots three">
+          <figure class="shot"><a href="https://www.cakezine.com/" target="_blank" rel="noopener"><img src="images/cz-forbidden.webp" width="335" height="466" alt="The Forbidden Fruit cover: pink script on lime green" loading="lazy"></a><figcaption>Forbidden Fruit</figcaption></figure>
+          <figure class="shot"><a href="https://www.cakezine.com/" target="_blank" rel="noopener"><img src="images/cz-candy.webp" width="438" height="584" alt="Candy Land shown as a crumpled red sweet wrapper on pale blue" loading="lazy"></a><figcaption>Candy Land, as a sweet wrapper</figcaption></figure>
+          <figure class="shot"><a href="https://www.cakezine.com/" target="_blank" rel="noopener"><img src="images/cz-steak.webp" width="255" height="465" alt="The Steak Zine cover, red and white like marbled beef" loading="lazy"></a><figcaption>Steak Zine, marbled</figcaption></figure>
+        </div>
+        <div class="shots three">
+          <figure class="shot"><img src="images/cz-red.webp" width="800" height="532" alt="The back and front covers of Daily Bread, red textured card with gold foil" loading="lazy"><figcaption>Daily Bread</figcaption></figure>
+          <figure class="shot"><img src="images/cz-embroidery.webp" width="471" height="572" alt="An embroidered illustration of a girl standing on a basket of bread surrounded by flowers" loading="lazy"><figcaption>Embroidery for an essay</figcaption></figure>
+          <figure class="shot"><img src="images/cz-toast.webp" width="471" height="665" alt="Slices of toast arranged on black to look like a bread clip" loading="lazy"><figcaption>Toast, as a bread clip</figcaption></figure>
+        </div>
+        <p class="hand">Full disclosure: it's print-only, so I've only seen it through its website and other people's photos.</p>
+        <p><b>What I'd take:</b> let each series dress for its subject. A biryani week and a filter-coffee week can look nothing alike and still both look like Dineout.</p>
+        <div class="links"><a href="https://www.cakezine.com/" target="_blank" rel="noopener">Cake Zine</a></div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     3. SCRIPT NOTES
+========================================================== -->
+<section class="answer" id="a3">
+  <div class="wrap">
+    <div class="a-head"><div>
+      <h2><span class="n0">3</span> Feedback on voiceover scripts</h2>
+      <p class="short">Izumi had its best material in the wrong place, and The Dumpling Project left out what makes it different. My comments are in red, cuts are struck through, and new lines are in green.</p>
+    </div><svg class="art" viewBox="0 0 160 160" aria-hidden="true"><rect x="30" y="26" width="76" height="104" rx="4"/><path d="M44 50h48M44 64h48M44 78h30M44 92h40"/><path d="M44 64h48" class="o strike"/><path d="M118 40l14 14-46 58-18 6 4-18z" class="o"/></svg></div>
+
+    <div class="seg" role="group" aria-label="View">
+      <button aria-pressed="true" data-view="track">Tracked changes</button>
+      <button aria-pressed="false" data-view="side">Side by side</button>
+    </div>
+
+    <!-- Izumi -->
+    <div class="r">
+      <div class="m">
+        <div class="doc" data-doc>
+          <h3>Izumi</h3>
+          <p class="where">Bandra, with Chef Nooresha Kably</p>
+          <p class="verdict"><b>The problem:</b> the funniest line, the news and a regular's mystery were all buried in the middle.</p>
+
+          <div class="tl"><span class="who">Chef</span><ins>"Simmer the broth at 99.87 degrees for 26 hours, 3 minutes and 44 seconds. Only water from the springs of Mount Fuji. Strain it through a silk cloth with a thread count of 1024." (pause) "Nah, just kidding." "It's really just attention to detail, high-quality ingredients, and pure passion."</ins> <span class="moved">moved up from the middle</span> <span class="cm">1</span></div>
+          <div class="tl gone"><span class="who">Chef</span><del>"No soy, no gluten, no nori, Jain, vegan. What's left? Take the avocado and eat it."</del> <span class="cm">2</span></div>
+          <div class="tl"><span class="who">VO</span><del>That's Chef Nooresha telling us about bizarre requests Izumi has received for delivery. We spent the day asking her what people love to order and she had interesting stories to share, like how many sushis have been ordered this year:</del><ins>That's Chef Nooresha Kably of Izumi, Bandra. We spent a day asking her what Mumbai orders, and she had some news for us too. But first, how much sushi has gone out this year:</ins> <span class="cm">5</span></div>
+          <div class="tl"><span class="who">Chef</span>"So far, it's been 20,000 and more, and it's ticking."</div>
+          <div class="tl"><span class="who">Question</span>"And what's the most ordered sushi?" <span class="moved">split out from her answer</span></div>
+          <div class="tl"><span class="who">Chef</span>"In the vegetarian, Crispy Edamame Avocado. It is my favourite, has always been. And as simple as it is, people love it. Non-vegetarian, the tempura prawn with the spicy mayo. But we also do one with a topping, which is the seared yuzu mayo and <del>santo pico</del><ins>tobiko</ins>." <span class="cm">3</span></div>
+          <div class="tl gone"><span class="who">VO and chef</span><del>And for ramen: "5,000-plus. It picks up the number of ramens that get consumed in the months of October, November, December, Jan."</del> <span class="cm">4</span></div>
+          <div class="tl gone"><span class="who">Chef</span><del>For those wondering the secret behind perfect ramen: the broth, Mount Fuji and silk cloth lines, "Nah, just kidding", then "It's really just attention to detail, high-quality ingredients, and pure passion."</del> <span class="moved">moved to the top, in full</span></div>
+          <div class="tl"><span class="who">VO</span><del>If you were on Swiggy Gourmet right now, here's what the chef recommends you order:</del><ins>And now, the news: the dine-in favourite, Prawn Okonomiyaki, is finally on the Swiggy Gourmet delivery menu.</ins></div>
+          <div class="tl"><span class="who">Chef</span><del>"One of them is the Prawn Okonomiyaki.</del> "We've had it on our menu for about a year, and it's an absolute favorite. So about time it's on the delivery menu."</div>
+          <div class="tl"><span class="who">VO</span><ins>One more thing.</ins> <del>Is there a regular who orders the same thing every week?</del><ins>There's a regular called Alice who orders the same thing every week.</ins></div>
+          <div class="tl"><span class="who">Chef</span>"I still want to meet her, but we know it's Sunday when she places her order. Her name is Alice. It's the same sushi, sashimi, nigiri." <span class="moved">her words, given their own line</span></div>
+          <div class="tl"><span class="who">VO</span><ins>Alice, if you're watching, the chef would love to say hi. Everyone else, help us find Alice: tag anyone who might be her.</ins> <span class="cm">6</span></div>
+          <div class="tl"><span class="who">VO</span><del>Alice, if you are watching this, you can also order the Sashmi Don, Yakitori Salad or Shoyu Chintan Ramen. Help us find Alice or comment down your go-to Izumi order on Swiggy Gourmet</del><ins>Order the Prawn Okonomiyaki on Swiggy Gourmet now.</ins> <span class="cm">7</span></div>
+          <div class="sbs-fb"><b class="fb-h">Main feedback</b><ul>
+            <li>Open on the chef's broth joke and "Nah, just kidding". It's the funniest line in the footage, and it was buried in the middle.</li>
+            <li>Say where we are. The original never names Izumi or Bandra.</li>
+            <li>Cut the "bizarre requests" line, which makes Jain and vegan diners the joke.</li>
+            <li>Keep one big number, the sushi count, and drop the ramen count.</li>
+            <li>Hint at the news early, then break it: Prawn Okonomiyaki is now on Swiggy Gourmet, and the chef says why in her own words.</li>
+            <li>End on one ask, finding Alice, then send people to Swiggy Gourmet for the dish.</li>
+            <li>Her lines stay word for word. Two fixes: tobiko, not "santo pico", and Sashimi Don.</li>
+          </ul></div>
+        </div>
+      </div>
+      <aside class="side cmts">
+        <div class="c"><span class="cm">1</span>The best line in the footage is in the middle. A straight-faced recipe and then "nah, just kidding" is a three-second hook. Open on it, with her real answer straight after, word for word.</div>
+        <div class="c"><span class="cm">2</span>Funny, but calling Jain and vegan requests "bizarre" makes those viewers the joke. Cut it.</div>
+        <div class="c"><span class="cm">3</span>Her lines stay word for word, because they sound natural. The interviewer's question gets its own line instead of sitting inside her answer. "Santo pico" was the transcript mishearing tobiko, flying-fish roe, which Izumi's menu confirms.</div>
+        <div class="c"><span class="cm">4</span>One big number per reel. The ramen count competes with the sushi count, so keep the sushi.</div>
+        <div class="c"><span class="cm">5</span>The original never names Izumi or Bandra, so the voiceover now says both. The news was buried near the end. A hint up top gives people a reason to stay, the voiceover breaks it and the chef says why in her own words, and the last line names the app, so they know where to order.</div>
+        <div class="c"><span class="cm">6</span>"Help us find" a regular is a format people already know and like, and the chef's own line sets it up. First name only.</div>
+        <div class="c good"><span class="cm">7</span>The old ending tried three things at once. Finding Alice is the ask, and the last line sends people to Swiggy Gourmet for the dish the reel was about. Also, it's Sashimi Don.</div>
+      </aside>
+    </div>
+
+    <!-- Dumpling Project -->
+    <div class="r" style="margin-top:34px">
+      <div class="m">
+        <div class="doc" data-doc>
+          <h3>The Dumpling Project</h3>
+          <p class="where">NIBM Road, Pune</p>
+          <p class="verdict"><b>The problem:</b> it leaves out what makes the place different, and calls itself easy on the pocket without ever giving a price.</p>
+          <div class="tl"><del>"Did you know about this small Asian Kitchen on NIBM Road?"</del><ins>"Kimchi and tofu. Lemongrass shrimp. Spinach and feta. Mushroom and truffle oil. All inside dumplings, from one kitchen on NIBM Road, Pune.</ins> <span class="cm">1</span></div>
+          <div class="tl"><del>Meet Dumpling Project, a place that'll satisfy your sushi cravings without burning a hole in your pocket!</del><ins>This is The Dumpling Project, and as the name says, dumplings are the main event, each served with dips they make in-house. There are gyoza, Nepali jhol momos, and a sriracha chicken one if you like heat.</ins> <span class="moved">dips moved up</span> <span class="cm">2</span></div>
+          <div class="tl"><del>As the name suggests, they seem to have taken it up as a project to serve you a variety of dumplings, baos, bowls, and more!</del><ins>And if someone in your group isn't in a dumpling mood, there are open and steamed baos, sushi and ramen too.</ins> <span class="cm">3</span></div>
+          <div class="tl gone"><del>All this goodness is prepared using quality ingredients and served with dips that they make in-house.</del> <span class="moved">dips moved up, next to the dumplings</span> <span class="cm">4</span></div>
+          <div class="tl"><ins>And it's pocket-friendly, at about ₹450 a person.</ins> <span class="cm">5</span></div>
+          <div class="tl"><del>So, if you're around, swing by and treat yourself to these umami-packed bites!</del><ins>The Dumpling Project, NIBM Road. Swing by this weekend. Which one are you trying first? Tell us in the comments."</ins> <span class="cm">6</span></div>
+          <div class="sbs-fb"><b class="fb-h">Main feedback</b><ul>
+            <li>Open on four fillings you won't find at a momo stall, instead of a question with nothing in it.</li>
+            <li>Lead with dumplings, and keep baos, sushi and ramen for whoever isn't in a dumpling mood.</li>
+            <li>Use the full name, The Dumpling Project, and say it's on NIBM Road, Pune.</li>
+            <li>Cut "quality ingredients" and "seem to". Keep the in-house dips, next to the dumplings.</li>
+            <li>Keep "pocket-friendly", with the price beside it: about ₹450 a person.</li>
+            <li>End on the name and the road, and a question viewers can answer before they've been.</li>
+          </ul></div>
+        </div>
+      </div>
+      <aside class="side cmts">
+        <div class="c"><span class="cm">1</span>Questions work fine as openers on Dineout's feed. This one just has nothing in it, and the script never says it's in Pune (fine to leave out if it goes up on Dineout Pune). A quick list of fillings gives people four reasons to keep watching, and these four are the ones you won't find at a momo stall.</div>
+        <div class="c"><span class="cm">2</span>It's a dumpling place, so lead on dumplings and keep sushi for later. Also, the name is The Dumpling Project, as on their NIBM Instagram, so it needs the "The".</div>
+        <div class="c"><span class="cm">3</span>Dumplings first, then the rest, so a group with mixed cravings knows it can order from one place. "Seem to" sounds unsure, and the name already makes the "project" point.</div>
+        <div class="c"><span class="cm">4</span>Every place claims "quality ingredients", so cut it. The in-house dips are worth keeping, and they belong with the dumplings, so they move up.</div>
+        <div class="c"><span class="cm">5</span>Say the price in the reel, so nobody has to ask for it in the comments. Keep "pocket-friendly", but put the number right next to it, so viewers can judge it for themselves.</div>
+        <div class="c good"><span class="cm">6</span>"Swing by" works, since it's dine-in. Say the name and the road once more at the end, so people remember where to go. The original asked viewers nothing, so it now ends on a question they can answer before they've been. Bonus: put the two fillings named most in the comments into a Stories poll.</div>
+      </aside>
+    </div>
+
+    <div class="r" style="margin-top:34px">
+      <div class="m">
+        <h3 class="sub-title" style="font-size:28px">5 questions I usually ask before writing a script</h3>
+        <ol class="brief5">
+          <li>What's the most surprising true thing in the footage? That's the hook.</li>
+          <li>Whose face or voice carries it?</li>
+          <li>Why go, or order, this week?</li>
+          <li>What's the one thing we ask the viewer to do? A guess, a vote or a score, if we can.</li>
+          <li>Which facts, prices and names have been checked, and with whom?</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     4. VIDEOS
+========================================================== -->
+<section class="answer" id="a4">
+  <div class="wrap">
+    <div class="a-head"><div>
+      <h2><span class="n0">4</span> Video clips</h2>
+      <p class="short">One video for each question, recorded on my laptop.</p>
+    </div><svg class="art" viewBox="0 0 160 160" aria-hidden="true"><path d="M40 40h80c0 26-18 44-40 44S40 66 40 40z"/><path d="M80 84v40M58 130h44"/><path d="M48 52h64" class="o"/><circle cx="106" cy="34" r="8" class="o"/><path d="M100 28l14 12" class="o"/></svg></div>
+    <p class="prose">All three videos are on Google Drive. Open them with the <b>Videos</b> link at the top right of this page, or <a href="https://drive.google.com/drive/folders/1t6rlaclE_h116f6OVt7Fgkc-zgCUDlWs?usp=sharing" target="_blank" rel="noopener">go straight to the folder</a>.</p>
+    <ol class="prose">
+      <li>A food misconception from my city</li>
+      <li>Five spots with exciting bar programmes</li>
+      <li>Karnataka's food culture and its homegrown coffee brands</li>
+    </ol>
+  </div>
+</section>
+
+<!-- =========================================================
+     WHY BENGALURU
+========================================================== -->
+<section class="answer why-blr" id="city">
+  <div class="wrap">
+    <h2 class="city-h">Statistics guiding my answers</h2>
+        <div class="proof-grid">
+      <article class="proof">
+        <b class="pn">83K <small>vs 67K</small></b>
+        <h3>Median views for reels that ask for a comment, against 67K for all of Dineout's reels</h3>
+        <p>So both reel scripts have one ask each: a verdict on a cocktail, and a filter-coffee pick. So do the rewrites in Answer 3.</p>
+        <div class="bk"><span>Backs</span><a class="backs" href="#a1">Answer 1 · the asks</a><a class="backs" href="#a3">Answer 3 · the endings</a></div>
+        <p class="ps">My count of @dineout.bengaluru</p>
+      </article>
+      <article class="proof">
+        <b class="pn">37K</b>
+        <h3>Median views for reels that open on a mood line, against 67K for all of Dineout's reels</h3>
+        <p>That's why my Má Là reel opens on who's cooking, and why the Izumi and The Dumpling Project hooks now lead with the most surprising true thing.</p>
+        <div class="bk"><span>Backs</span><a class="backs" href="#a1">Answer 1 · the Má Là hooks</a><a class="backs" href="#a3">Answer 3 · the new hooks</a></div>
+        <p class="ps">My count of @dineout.bengaluru</p>
+      </article>
+      <article class="proof">
+        <b class="pn">86K <small>vs 62K</small></b>
+        <h3>Median views for reels that name the people behind the food, against 62K for those that don't</h3>
+        <p>So the Má Là reel opens on the two founders, Shriya says her own line in the BuCo. reel, and "whose face or voice carries it?" is question 2 on my checklist.</p>
+        <div class="bk"><span>Backs</span><a class="backs" href="#a1">Answer 1 · both openings</a><a class="backs" href="#a3">Answer 3 · the checklist</a></div>
+        <p class="ps">My count of @dineout.bengaluru</p>
+      </article>
+      <article class="proof">
+        <b class="pn">46%</b>
+        <h3>Of Bengaluru Urban's residents moved here from somewhere else</h3>
+        <p>So Vittles' Newcomer's Guide is the thing I'd borrow first, and Homesick in the extras is built for them.</p>
+        <div class="bk"><span>Backs</span><a class="backs" href="#a2">Answer 2 · Vittles</a></div>
+        <p class="ps">Census 2011, via The News Minute</p>
+      </article>
+      <article class="proof">
+        <b class="pn">44%</b>
+        <h3>Of the city speaks Kannada as a mother tongue, among 107 languages</h3>
+        <p>Food is the one thing everyone reads the same way, so the BuCo. script hands viewers one Kannada word to order with: motte.</p>
+        <div class="bk"><span>Backs</span><a class="backs" href="#a1">Answer 1 · the Motte Bun</a></div>
+        <p class="ps">Times of India, on the 2011 Census</p>
+      </article>
+      <article class="proof">
+        <b class="pn">110K</b>
+        <h3>Median views for reels about Karnataka food, the second-best subject on Dineout's feed</h3>
+        <p>So my café pick is Mangalorean.</p>
+        <div class="bk"><span>Backs</span><a class="backs" href="#a1">Answer 1 · BuCo.</a></div>
+        <p class="ps">My count of @dineout.bengaluru</p>
+      </article>
+    </div>
+  </div>
+
+  <section class="part-head">
+    <div class="wrap">
+            <h3 class="part-t">What Dineout's reels show</h3>
+      <p class="prose">My count of @dineout.bengaluru's public reels, December 2025 to December 2026.</p>
+    </div>
+  </section>
+
+  <!-- what the audience watches -->
+  <section>
+    <div class="wrap">
+      <h3 class="sub-title">What Dineout's audience actually watches</h3>
+      <p class="prose">Median views per reel, by what the reel was about. The dashed line is the median for all of Dineout's reels. Turn on my notes to see what's behind each row.</p>
+      <div class="chart" id="chart"></div>
+    </div>
+  </section>
+
+  <!-- when to post -->
+  <section>
+    <div class="wrap">
+      <h3 class="sub-title">The busiest hour is the worst one</h3>
+      <p class="prose">Here are 350 of Dineout's reels, sorted by the time of day they went up.</p>
+      <div class="clock">
+        <div class="slot"><b>Before 3 pm</b><div class="big">83K</div><div class="n">122 reels</div></div>
+        <div class="slot"><b>3 to 6 pm</b><div class="big">71K</div><div class="n">66 reels</div></div>
+        <div class="slot bad"><b>6 to 7 pm</b><div class="big">46K</div><div class="n">103 reels, the most</div></div>
+        <div class="slot"><b>After 7 pm</b><div class="big">90K</div><div class="n">59 reels</div></div>
+      </div>
+      <p class="prose">Offers cluster at 6, which explains some of it.
+        <button class="why" aria-expanded="false" aria-controls="slip-t1">but not all of it</button>
+        <span class="slip" id="slip-t1" hidden>Take the offers out and everyday reels at 6 to 7 pm still get 47.7K, against 82.4K before 3. It may simply be the hour when every brand in the city posts. A few weeks of posting at lunch and after 8 would show whether the slot is the problem.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- comments -->
+  <section>
+    <div class="wrap">
+      <h3 class="sub-title">What the comments said</h3>
+      <p class="prose">The most-liked comments on seven of the biggest reels. Swipe along.</p>
+      <div class="wall" tabindex="0" aria-label="Comment cards, scroll sideways">
+        <div class="cmt"><span class="reel">Raja Gobi, JP Nagar</span><span class="views">2.2M views</span><q>overhyped</q><span>Top comment is about a stomach ache. Several say try Ravi Gobi instead.</span><span class="likes">492 likes</span></div>
+        <div class="cmt"><span class="reel">Tenzin Kitchen</span><span class="views">1.1M views</span><q>it was fine only</q><span>Underneath: people remembering college brunches there.</span><span class="likes">809 likes</span></div>
+        <div class="cmt"><span class="reel">Nagarjuna</span><span class="views">888K views</span><q>(five comments about the Coca-Cola tie-in)</q><span>The sixth is a woman remembering bringing her husband there.</span><span class="likes">2,514 likes between them</span></div>
+        <div class="cmt"><span class="reel">Momos, worth the metro</span><span class="views">812K views</span><q>very mid</q><span>"Overhyped" shows up too.</span><span class="likes">top replies</span></div>
+        <div class="cmt"><span class="reel">Mitra Cafe</span><span class="views">571K views</span><q>the people here just know us and our order</q><span>The top comment recommends two more Bengali places.</span><span class="likes">218 likes on the top one</span></div>
+        <div class="cmt"><span class="reel">IKEA's darshini</span><span class="views">506K views</span><q>(jokes about overspending)</q><span>And about the hour-long trip to Nagasandra.</span><span class="likes">624 likes</span></div>
+        <div class="cmt"><span class="reel">Dolphins Bar</span><span class="views">427K views</span><q>(someone who's been coming since the late 1970s)</q><span>The comments under old places read like a guestbook.</span><span class="likes"> </span></div>
+      </div>
+      <p class="prose">Two things kept coming up. People check the hype, and people answer with memories. Most of the eight ideas in the extras are built on those two.</p>
+    </div>
+  </section>
+
+  <!-- vs district -->
+  <section>
+    <div class="wrap">
+      <h3 class="sub-title">Dineout isn't losing to District</h3>
+      <div class="mini">
+        <div><span class="k">Median views per reel</span><div class="v">66.7K <small>vs 21.1K</small></div></div>
+        <div><span class="k">Likes per view</span><div class="v">1.8% <small>vs 1.9%</small></div></div>
+        <div><span class="k">Comments per 10K views</span><div class="v">2.5 <small>vs 4.3</small></div></div>
+      </div>
+      <p class="prose" style="margin-top:14px">District's huge numbers are mostly ads from its national accounts. It does get people talking more, though, which is why I keep asking for comments. And November's dip seems to have a clear cause.
+        <button class="why" aria-expanded="false" aria-controls="slip-v1">what happened in November</button>
+        <span class="slip" id="slip-v1" hidden>Dineout's median fell to 43K. In the same month the guest-led series, Being Bangalorean, went from 14% of reels to none, and reels about old places fell from 15% to 3%. Those are two of the strongest formats on the feed.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="part-head">
+    <div class="wrap">
+            <h3 class="part-t">Eating out in Bengaluru in 2026</h3>
+      <p class="prose">Swiggy's year-end report isn't out yet, so this is from quarterly results and the news.</p>
+    </div>
+  </section>
+
+  <!-- 2026 -->
+  <section>
+    <div class="wrap">
+      <h3 class="sub-title">What went well, what got worse, what shifted</h3>
+      <p class="prose">Short version: Bengaluru still goes out, but it's paying more and choosing more carefully.</p>
+      <div class="piles">
+        <div class="pile good"><h4>Went well</h4><ul>
+          <li><b>+35%</b>More spent through Dineout and Scenes from July to September than a year earlier: ₹1,508 crore in all</li>
+          <li><b>+41%</b>Rise in Dineout bookings during IPL 2026, as Swiggy reported it. Bengaluru led on the day of the final</li>
+          <li><b>2 in 3</b>Valentine's Day bookings on Dineout were made just hours before dinner</li>
+        </ul></div>
+        <div class="pile bad"><h4>Got worse</h4><ul>
+          <li><b>10–15%</b>How much menu prices went up in November, the second rise this year</li>
+          <li><b>18,000+</b>Tech jobs in India put at risk this year by AI and restructuring</li>
+          <li><b>6–8%</b>How short-staffed most Bengaluru restaurants are</li>
+        </ul></div>
+        <div class="pile shift"><h4>Shifted</h4><ul>
+          <li><b>20–25%</b>How much cheaper premium beer and whisky got on paper after May's excise change. Bars, people say, still charge the old price</li>
+          <li><b>₹242 → ₹327</b>What the average Dineout diner saved, 2024 to 2025, while the number of diners grew 8%. Discounts are paying for more of each meal</li>
+          <li><b>1 in 9</b>Swiggy food orders in January that came from its healthy range</li>
+          <li><b>North</b>On New Year's Eve the central business district, around MG Road and Brigade Road, struggled while Koramangala and the northern suburbs were full</li>
+        </ul></div>
+      </div>
+      <p class="prose" style="margin-top:12px">What it changes: say the price every time, build around occasions, and keep deals in the caption, since reels built around an offer get 42K against 67K for the rest.
+        <button class="why" aria-expanded="false" aria-controls="slip-y1">and the hook I like most</button>
+        <span class="slip" id="slip-y1" hidden>"Beer got 20% cheaper in May. Did your pub notice?" Order the same pint at ten pubs, and name the ones that passed the cut on. It answers a complaint people are already making, and it's nice to the bars that played fair.</span>
+      </p>
+    </div>
+  </section>
+</section>
+
+<div class="extras-gate" id="extras">
+  <div class="wrap">
+    <h2 class="s-title">Extra helpings</h2>
+    <p class="prose" style="margin-top:12px">Eight ideas for Dineout Bengaluru. Each one uses something Dineout has that the creator pages don't. Open it if you're curious.</p>
+    <button class="open-extras" aria-expanded="false" aria-controls="extras-body"><svg class="cloche" viewBox="0 0 40 30" aria-hidden="true"><g class="lid"><path d="M7 21a13 13 0 0 1 26 0z"/><path d="M18.5 8h3"/><path d="M20 8v-1.5"/></g><g class="whiff"><path d="M16 17c-2-2 2-3 0-5"/><path d="M24 17c-2-2 2-3 0-5"/></g><path d="M3 22h34"/><path d="M8 25h24"/></svg><span class="lbl">Open the extras</span></button>
+  </div>
+</div>
+
+<div class="extras" id="extras-body" hidden>
+
+  <!-- bets -->
+  <section id="bets">
+    <div class="wrap">
+      <p class="prose">Bookings, a booking button, and a year of its own audience's reactions. Tap one to read it.</p>
+      <div class="bets" role="group" aria-label="Eight ideas"></div>
+      <div class="bet-detail" id="bet-detail" hidden aria-live="polite"></div>
+    </div>
+  </section>
+
+
+
+</div>
+
+<!-- =========================================================
+     SOURCES
+========================================================== -->
+<section class="answer sources-sec" id="sources">
+  <div class="wrap">
+    <h2 class="city-h">Sources</h2>
+    <p class="prose">Every link behind the answers, grouped by where it's used.</p>
+      <details class="sources" open>
+        <summary>All sources</summary>
+        <div class="in">
+          <h5>My own counting</h5>
+          <ul>
+            <li>Public pages of @dineout.bengaluru and @inyourdistrict.bengaluru, December 2025 to December 2026, counted on 11 and 12 December 2026. Views from the Reels tab, likes and comments from each reel, dates decoded from post IDs. Every "average" on this page is a median, so one viral reel can't skew it.</li>
+            <li>Other accounts: @sobengaluru, @bangalorefoodbomb, @thenodmag.</li>
+            <li>Parsing the numbers: I used Claude to help sort and tally the reel data I collected (views, likes, comments and posting times) and to work out the medians.</li>
+          </ul>
+          <h5>The reels</h5>
+          <ul>
+            <li><a href="https://homegrown.co.in/homegrown-explore/from-a-home-supper-club-to-a-restaurant-m-l-kitchen-brings-chengdu-to-bengaluru" target="_blank" rel="noopener">Má Là Kitchen's story, Homegrown</a></li>
+            <li><a href="https://ellegourmet.in/food/buco-bengaluru-a-little-bit-of-mangaluru-comes-to-town-12812896" target="_blank" rel="noopener">BuCo.'s menu and coffee, Elle Gourmet</a></li>
+            <li><a href="https://www.restaurantindia.in/news/mangalorean-caf-brand-buco-enters-bengaluru-with-new-outlet-in-kodihalli.n17594" target="_blank" rel="noopener">BuCo.'s founders, the katte and Shriya's quote, Restaurant India</a></li>
+            <li><a href="https://www.instagram.com/buco.blr/" target="_blank" rel="noopener">BuCo.'s current hours, @buco.blr (checked 12 Dec)</a></li>
+            <li><a href="https://hospibuz.com/hotel/Hotel-listicles/hilton-and-hilton-garden-inn-bengaluru-embassy-manyata-business-park-brings-the-world-famous-3d-dining-spectacle-to-south-india-11138291" target="_blank" rel="noopener">Le Petit Chef launch and prices, Hospibuz</a></li>
+            <li><a href="https://www.bwtravel.com/industry-insights/le-petit-chef-brings-3d-immersive-dining-to-hilton-bengaluru-11146544" target="_blank" rel="noopener">Le Petit Chef at Hilton Bengaluru, BW Travel</a></li>
+            <li><a href="https://www.restaurantindia.in/news/renaissance-bengaluru-race-course-hotel-opens-anglo-indian-restaurant-cooke-town.n17586" target="_blank" rel="noopener">Cooke Town, Restaurant India</a> and <a href="https://www.bwhotelier.com/article/chor-bizarre-makes-its-southern-debut-at-renaissance-bengaluru-race-course-hotel-633741" target="_blank" rel="noopener">Chor Bizarre, BW Hotelier</a></li>
+            <li><a href="https://www.instagram.com/reel/DgkRrc4SIKe/" target="_blank" rel="noopener">Dineout's Má Là reel, where the founders say they're both Stanford alumni</a></li>
+            <li><a href="https://www.eazydiner.com/bengaluru/ma-la-kitchen-indiranagar-east-bengaluru-720778" target="_blank" rel="noopener">Má Là Kitchen's hours and price for two, EazyDiner</a></li>
+            <li><a href="https://www.zomato.com/pune/dumpling-project-nibm-road" target="_blank" rel="noopener">Dumpling Project, NIBM Road, Zomato</a> and <a href="https://www.district.in/dining/pune/dumpling-project-1-aundh" target="_blank" rel="noopener">reviews, District</a></li>
+            <li><a href="https://www.urbanly.in/pune/this-aundh-eatery-has-the-craziest-varieties-of-dumplings-in-pune/" target="_blank" rel="noopener">The Dumpling Project's fillings, Urbanly</a></li>
+          </ul>
+          <h5>The creator and the mentions</h5>
+          <ul>
+            <li><a href="https://www.youtube.com/@LisaNguyen" target="_blank" rel="noopener">Lisa Nguyen on YouTube: subscribers, view counts and transcripts, read 12 Dec</a></li>
+            <li><a href="https://www.instagram.com/its.lisanguyen/" target="_blank" rel="noopener">Lisa Nguyen on Instagram: followers and about 390 reels back to autumn 2024</a></li>
+            <li><a href="https://instantramen.com/" target="_blank" rel="noopener">InstantRamen.com</a></li>
+            <li><a href="https://www.thestandard.com.hk/news/article/340748/Global-instant-noodle-demand-tops-124-billion-servings-China-and-Hong-Kong-lead" target="_blank" rel="noopener">India's 9.6 billion servings of instant noodles in 2025, The Standard</a></li>
+            <li><a href="https://vittles.substack.com/about" target="_blank" rel="noopener">Vittles, about and masthead</a></li>
+            <li><a href="https://www.newstatesman.com/comment/2023/08/jonathan-nunn-vittles-newsletter-trolling" target="_blank" rel="noopener">Jonathan Nunn and Vittles, New Statesman</a></li>
+            <li><a href="https://interviewmagazine.com/culture/the-ladies-of-cake-zine-are-making-sweets-cool-again" target="_blank" rel="noopener">The ladies of Cake Zine, Interview</a> and <a href="https://magculture.com/products/steak-zine-1" target="_blank" rel="noopener">Steak Zine, magCulture</a></li>
+          </ul>
+          <h5>The city</h5>
+          <ul>
+            <li><a href="https://www.thenewsminute.com/news/andhra-has-highest-no-migrants-south-india-reveals-census-migration-data-106449" target="_blank" rel="noopener">Bengaluru's 2011 migrant population, The News Minute</a></li>
+            <li><a href="https://www.inkl.com/news/at-107-maximum-languages-spoken-in-bengaluru" target="_blank" rel="noopener">107 languages spoken in Bengaluru, Times of India</a></li>
+            <li><a href="https://www.deccanherald.com/india/karnataka/bengaluru/why-does-bengaluru-feel-lonely-4052307" target="_blank" rel="noopener">Why does Bengaluru feel lonely?, Deccan Herald</a></li>
+            <li><a href="https://www.magzter.com/nl/stories/newspaper/Financial-Express-Kochi/TABLE-FOR-ONE" target="_blank" rel="noopener">Table for one, Financial Express</a></li>
+            <li><a href="https://www.tomtom.com/traffic-index/bengaluru-traffic" target="_blank" rel="noopener">TomTom Traffic Index 2025, Bengaluru</a></li>
+          </ul>
+          <h5>Instagram itself</h5>
+          <ul>
+            <li><a href="https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first/" target="_blank" rel="noopener">Trial Reels, Meta</a></li>
+            <li><a href="https://about.instagram.com/blog/announcements/introducing-the-emoji-slider-sticker" target="_blank" rel="noopener">The emoji slider shows the running average, Instagram</a></li>
+            <li><a href="https://ppc.land/instagram-content-becomes-searchable-on-google-starting-july-10/" target="_blank" rel="noopener">Instagram posts indexed by Google from July 2025, PPC Land</a></li>
+            <li><a href="https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation/" target="_blank" rel="noopener">Meta AI dubbing in Kannada, Meta</a></li>
+          </ul>
+          <h5>The eight ideas</h5>
+          <ul>
+            <li><a href="https://www.cushmanwakefield.com/en/india/news/2024/12/delhis-khan-market-is-22nd-most-expensive-mainstreet-globally" target="_blank" rel="noopener">100 Feet Road's 32% rent growth, Cushman &amp; Wakefield</a></li>
+            <li><a href="https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend" target="_blank" rel="noopener">About 50 hours to make a casual friend, University of Kansas</a></li>
+          </ul>
+          <h5>Trust and reviews</h5>
+          <ul>
+            <li><a href="https://indiantelevision.com/mam/influencers-under-the-lens-as-asci-flags-brands-over-hidden-ads/" target="_blank" rel="noopener">ASCI: 97.3% of influencer ads reviewed in FY26 broke its rules, Indian Television</a></li>
+            <li><a href="https://www.storyboard18.com/advertising/95-of-influencer-ads-scrutinised-by-asci-required-modification-personal-care-leads-violations-115496.htm" target="_blank" rel="noopener">ASCI, April to September 2026, Storyboard18</a></li>
+            <li><a href="https://guide.michelin.com/gb/en/article/features/everything-you-want-to-know-about-the-michelin-guide-inspectors" target="_blank" rel="noopener">How Michelin's inspectors work, Michelin Guide</a></li>
+            <li><a href="https://oteats.outlooktraveller.com/whats-new/is-the-michelin-guide-finally-setting-foot-in-india" target="_blank" rel="noopener">Michelin and India, Outlook Traveller</a></li>
+            <li><a href="https://som.yale.edu/story/2024/new-food-critic-ai-generated-restaurant-reviews-fool-best-us" target="_blank" rel="noopener">AI-written restaurant reviews, Yale School of Management</a></li>
+          </ul>
+          <h5>2026 in Bengaluru</h5>
+          <ul>
+            <li><a href="https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf" target="_blank" rel="noopener">Swiggy Q2 FY27 shareholder letter</a></li>
+            <li><a href="https://www.kalkine.co.in/article/earnings/eternal-ltd-nseeternal-q2-fy27-profit-nearly-doubles-as-blinkit-lifts-its-store-ambitions" target="_blank" rel="noopener">Eternal Q2 FY27, Kalkine</a></li>
+            <li><a href="https://www.hotelierindia.com/operations/6200-orders-a-minute-how-ipl-2026-fuelled-a-food-frenzy" target="_blank" rel="noopener">IPL 2026 and Dineout, Hotelier India</a></li>
+            <li><a href="https://mediaindia.eu/?p=151275" target="_blank" rel="noopener">Valentine's Day 2026 on Dineout, Media India</a></li>
+            <li><a href="https://www.swiggy.com/corporate/?p=8736" target="_blank" rel="noopener">How India Swiggy'd 2024</a> and <a href="https://smestreet.in/sectors/swiggy-2025-report-shows-what-india-ate-ordered-and-loved-11000248" target="_blank" rel="noopener">2025, SME Street</a></li>
+            <li><a href="https://indianopinion.org/bengaluru-mumbai-pune-face-10-to-15-restaurant-price-hike/" target="_blank" rel="noopener">The November price rise, Indian Opinion</a></li>
+            <li><a href="https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-restaurants-struggle-with-high-staff-turnover-4232677" target="_blank" rel="noopener">Staff turnover, Deccan Herald</a></li>
+            <li><a href="https://www.businesstoday.in/technology/news/story/tech-layoffs-in-india-in-2026-ai-push-and-restructuring-have-put-over-18000-jobs-at-risk-571087-2026-12-03" target="_blank" rel="noopener">Tech layoffs in 2026, Business Today</a></li>
+            <li><a href="https://www.deccanherald.com/india/karnataka/premium-beer-whiskey-prices-fall-by-20-to-25-under-govt-s-new-excise-policy-4004899" target="_blank" rel="noopener">The excise change, Deccan Herald</a> and <a href="https://www.pressreader.com/india/the-hindu-bangalore-9ww1/20260530/281621017000152" target="_blank" rel="noopener">overcharging complaints, The Hindu</a></li>
+            <li><a href="https://www.swiggy.com/corporate/press-release/1-in-9-orders-on-swiggy-now-an-eatright-order-as-healthy-eating-becomes-increasingly-mainstream/" target="_blank" rel="noopener">1 in 9 orders from the healthy range, Swiggy</a></li>
+            <li><a href="https://newskarnataka.com/bengaluru/new-year-revelry-brings-mixed-fortunes-for-bengalurus-bars/01012026" target="_blank" rel="noopener">New Year's Eve in the central business district, News Karnataka</a></li>
+            <li><a href="https://www.thenewsminute.com/news/andhra-has-highest-no-migrants-south-india-reveals-census-migration-data-106449" target="_blank" rel="noopener">Bengaluru's 2011 migrant numbers, The News Minute</a></li>
+          </ul>
+        </div>
+      </details>
+  </div>
+</section>
+
+
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="sign">Thanks for reading. Rrit <svg class="pour" viewBox="0 0 60 58" aria-hidden="true"><g class="tumbler"><path d="M37 6h14l-2 24h-10z"/><path d="M36.5 10h15"/></g><path class="stream" d="M28.5 20c-2 7-3.5 14-4 22"/><path d="M4 44h44"/><path d="M8 44c2 7 7 10 18 10s16-3 18-10"/></svg></p>
+    <p class="prose">If anything on this page doesn't load, the Google Doc has all of it.</p>
+  </div>
+</footer>
+
+<script>
+/* ===========================================================
+   EDIT THESE
+   LINKS: your Google Doc and Drive folder (leave "" to hide)
+   VIDEOS: an .mp4 path (e.g. "videos/1.mp4") or a
+           Google Drive share link. Leave "" for the empty phone.
+=========================================================== */
+const LINKS = {
+  doc:   "https://docs.google.com/document/d/1FpfDgQ4ZM4Mlpp_QFHdeCCtlrfWLbezIXn-SYYkBRq0/edit?usp=sharing",
+  drive: "https://drive.google.com/drive/folders/1t6rlaclE_h116f6OVt7Fgkc-zgCUDlWs?usp=sharing"
+};
+const VIDEOS = ["", "", ""];
+/* PHOTOS: paste an Instagram post link (copy link in the app) to show the official embed. Leave "" to hide the slot. */
+const PHOTOS = {
+  buco:   "",   // a BuCo. post, e.g. https://www.instagram.com/p/XXXX/
+};
+
+/* ------------------------- scripts ------------------------- */
+const SCRIPTS = {
+  a: [
+    {t:"0–6s", hook:"Hook 1", vo:"Two Stanford alumni, years in tech and finance, now cooking the food of Bengaluru's sister city, Chengdu.", why:"Their own words in <a href='https://www.instagram.com/reel/DgkRrc4SIKe/' target='_blank' rel='noopener'>Dineout's reel</a>: \"We are both Stanford alumni.\" In a city that runs on tech jobs, the surprise is who's cooking, and breaking an expectation in the first second is what makes people stop and look. The sister-city link District used rides along."},
+    {t:"6–14s", hook:"Hook 2", vo:"For three years, their address was a well-kept secret, shared only the day before your visit. Now it's finally open to all.", why:"A secret you can finally have. It opens a curiosity gap, and people keep watching to close it, so the address waits until the very end."},
+    {t:"14–21s", hook:"Hook 3", vo:"Má Là Kitchen was an invite-only supper club in their flat. Somehow, over three thousand people found their way to that table.", why:"Scarcity and social proof in one line: three thousand people got in, and most of the city never did. Numbers from <a href='https://homegrown.co.in/homegrown-explore/from-a-home-supper-club-to-a-restaurant-m-l-kitchen-brings-chengdu-to-bengaluru' target='_blank' rel='noopener'>Homegrown</a>."},
+    {t:"21–24s", vo:"This November, it became a full-blown restaurant."},
+    {t:"24–36s", vo:"Dongli is from Chengdu. When COVID kept her in Bengaluru, she and Aditya started cooking the food she missed, for fourteen strangers at a time.", why:"Better told by the two of them on camera. A face and a personal reason earn trust faster than a voiceover, and reels with a guest or host on camera are Dineout's strongest, at 135K."},
+    {t:"36–58s", vo:"And if Sichuan food is new to you, here's what you're signing up for: má is that electric tingle from the peppercorn, and là is the chilli heat. Start with the garlic white pork and the dan dan noodles, then move on to má là douhua - silky tofu in chilli oil that leaves your whole mouth buzzing.", why:"Naming the sensation before the first bite turns the fear of an unfamiliar cuisine into anticipation. Once you know what má and là mean, every dish after makes sense."},
+    {t:"58–69s", vo:"Oh, and there's a cocktail with carrot and jalapeño in it. Order it this weekend and tell us in the comments if it's a hit or a miss.", why:"Hit or miss is an easy question to answer in the comments: two choices take less thought than an open question, so more people reply. District gets 4.3 comments per 10K views to Dineout's 2.5."},
+    {t:"69–82s", vo:"And now, the address… <i class=\"cue\">(drumroll)</i> First floor, Meenakshi Towers, 100 Feet Road, Indiranagar. Dinner for two is about forty-five hundred rupees, and they're only open in the evenings, so book a table ahead of time.", why:"The payoff that closes the loop hook 2 opened, and the price before anyone has to ask, so nothing uncertain sits between watching and booking. ₹4,500 for two is what EazyDiner and District list."}
+  ],
+  b: [
+    {t:"0–9s", hook:"Hook", vo:"We found a new café in Bengaluru with no espresso machine, and it's on purpose. The chef interned at Gaggan in Bangkok, which went on to win two Michelin stars.", why:"The surprise first, because the unexpected is what holds attention. Michelin second, as borrowed authority that makes the surprise believable. Gaggan's two stars came in December 2017."},
+    {t:"9–19s", vo:"Every cup is filter coffee, made the darshini way: eighty per cent coffee, twenty per cent chicory. This is BuCo., in Kodihalli, just down the road from Indiranagar's espresso bars.", why:"Every Bengaluru viewer knows the darshini cup, and the familiar makes the new feel safe: people warm to what they already recognise."},
+    {t:"19–29s", vo:"Chef Shriya puts it simply: “Everything is made in-house and every element is locally sourced. There are no shortcuts, not because it is trendy, but because the food demands it.”", why:"Her words, from Restaurant India. A founder's own conviction persuades more than a narrator's praise. Better still on camera."},
+    {t:"29–42s", vo:"Shriya and Varun Shetty started BuCo. in Mangaluru, and now their Bengaluru café brings that old Mangalorean home feel to town - cool red oxide floors, and a katte by the front door where you can just sit and watch the street.", why:"Written to stir nostalgia. Red oxide floors and a katte, a raised sit-out by the door, are the old home many viewers grew up in or visited at a grandparent's, and nostalgia makes people feel warmer toward a place."},
+    {t:"42–53s", vo:"When you go, get the Motte Bun. Motte is Kannada for egg - so you get rich egg roast masala and a jammy soft-boiled egg tucked into warm milk brioche, with curry leaf mayo.", why:"Karnataka food is Dineout's second-strongest topic, at 110K views against 67K for the whole feed, and a Kannada word tells locals the reel is made for them, not for visitors. Newcomers get one word to use at the counter."},
+    {t:"53–58s", vo:"Pair it with the Brown Girl: filter decoction, jaggery, oat milk and whipped brown butter.", why:"Concrete, sensory detail is easier to picture and remember than “delicious”. Ingredients as Elle Gourmet lists them."},
+    {t:"58–72s", vo:"Bengaluru's mornings are about as cold as they get right now, which is the best excuse there is for a hot filter coffee and a spot downstairs… <i class=\"cue\">(pause, lean in, drop to a whisper)</i> Just a heads-up, though - if you brought a laptop, get a seat upstairs.", why:"Cold mornings act as a trigger. A chilly morning this month can bring the reel back to mind, and what comes to mind often gets talked about often. The drop to a whisper breaks the rhythm near the end, when attention drifts, and a sudden change in voice pulls it back. It also makes the laptop rule sound like a friend's tip instead of a telling-off."},
+    {t:"72–80s", vo:"Drop by BuCo. on 6th Cross in HAL 2nd Stage. Doors open at 8 am, and a meal for two runs about fifteen hundred rupees.", why:"Price said out loud, so nobody has to ask for it in the comments and no doubt is left to stop anyone going. Hours per @buco.blr."},
+    {t:"80–87s", vo:"Who do you think makes the best filter coffee in Bengaluru? Drop your pick in the comments. If we get enough names, we might just turn it into a series.", why:"Naming a favourite lets people show off their taste, so it gets answers, and a possible series gives a reason to follow. Same promise as the caption, and it stays a maybe."}
+  ]
+};
+
+const CHART = [
+  {k:"A guest or host on camera", v:135, n:"Guest-led series like Being Bangalorean. The strongest thing on the feed."},
+  {k:"Karnataka food", v:110, n:"Second best. And on a Kannada-leaning page, a Tumakuru idli spot did 3.5M."},
+  {k:"Places with history", v:101, n:"Dolphins, a pub two regulars saved, did 427K."},
+  {k:"A drive or day trip", v:97, n:"Only 13 reels, so treat this one gently."},
+  {k:"Street food and cheap eats", v:92, n:"64 reels. Value does well, which matters more in a year of price rises."},
+  {k:"Asks for a comment", v:83, n:"Give people a job and they take it."},
+  {k:"All of Dineout's reels", v:67, n:"369 reels. This is the dashed line.", feed:true},
+  {k:"Cafés", v:46, n:"Except when it's about where the coffee comes from. Two reels on a grower family got 113K and 121K."},
+  {k:"New openings", v:43, n:"An opening needs a story to carry the reel."},
+  {k:"Built around an offer", v:42, n:"When the deal is the content, reach drops. Hence: deal in the comments."},
+  {k:"Opens on a mood line", v:37, n:"\"I've been having a very ... time of my life lately\" style openers."},
+  {k:"Bars", v:36, n:"The weakest category."}
+];
+
+const BETS = [
+  {name:"Bill Attached", line:"Anonymous reviews, paid for, bill on screen", fav:true,
+   what:"A small desk that eats the way Michelin's inspectors do: books under another name, pays in full, never tells the restaurant. Every review ends on the bill and a plain score out of ten. Its second format is We Went Back: three months after a Dineout reel goes viral, the desk goes back and answers the top complaint. (Tenzin's says \"it was fine only\". Is it?)",
+   why:"ASCI found 97.3% of the influencer ads it reviewed in 2025–26 broke its rules, and India still has no Michelin Guide. Verdict reels already get 81K on Dineout's feed against 65K for the rest. Keith Lee built an audience of millions in the US by paying for every meal he reviews.",
+   risk:"Dineout earns from restaurants, so people will doubt it. The rules go on the profile first. The first free meal, or the first softened review of a partner, ends it."},
+  {name:"Homesick", line:"Newcomers find the food that tastes like home", fav:true,
+   what:"Nearly half of Bengaluru moved here from somewhere else. Each episode follows one of them to the place closest to home, and to the server who knows their order. It ends on: where do you go when you miss home? And one Kannada food word for the newcomer to use on their next order.",
+   why:"Regional-food reels get 81K against 58K for the rest. Two Bengali-food reels got 571K and 295K, and the comments under them were people swapping places. Nearly two-thirds of the city's migrants came from elsewhere in Karnataka, so the episodes should too.",
+   risk:"\"Best Bengali food\" starts fights. It's always \"closest to home for this one person\", and the comments can argue the rest."},
+  {name:"Table for One", line:"Where you can eat alone and feel fine about it",
+   what:"Each episode tests three places for one person: does the host flinch, is there a counter seat, are there small plates, can you sit with a book. It ends on a plain score and a booking link for the counter seat.",
+   why:"Friendship research suggests it takes about 50 hours together to turn an acquaintance into a casual friend, and a city where half the people moved in has a lot of people short of those hours. Swiggy Scenes already has a solo category and District offers tables for one, so the demand is there. Nobody is reviewing the experience.",
+   risk:"Calling a place bad for solo diners can sting. Lead with the places that do it well, and let the comments name the rest."},
+  {name:"The 3-km Rule", line:"Only places within 3 km of where you log off",
+   what:"Each episode starts outside an office in Bellandur, Whitefield, Hebbal or JP Nagar at 7 pm and recommends only places within three kilometres. It ends on the travel time and the bill.",
+   why:"A 10 km drive took 36 minutes on average in 2025. On New Year's Eve the central business district struggled while Koramangala and the northern suburbs were full. People eat near where they live and work, and most food pages still shoot in the same two neighbourhoods.",
+   risk:"Some areas have thin pickings. Say so. It's useful to viewers, and it tells restaurants where to open next."},
+  {name:"Full House", line:"Fill a much-loved old place on a slow weeknight",
+   what:"Once a month, pick an old restaurant the city loves that goes quiet midweek. A reel tells its story and opens bookings for one evening. A second reel shows the full room.",
+   why:"Reels about places with history get 101K. The comments under them are full of people who want these places to survive. This gives them something to do about it, and every booking is countable.",
+   risk:"Nobody wants to be called struggling, so the reel says \"a night for Dolphins\" and the restaurant picks the night."},
+  {name:"What Pays the Rent", line:"The business behind an independent restaurant, in a minute",
+   what:"A short business story from one independent kitchen: what a day of rent costs, which dish pays for it, and why a Tuesday lunch matters more than a Saturday queue. It ends with: book a weekday table.",
+   why:"Indiranagar's 100 Feet Road had the fastest rent growth of any main street in Asia-Pacific in Cushman & Wakefield's 2024 report, 32% in a year, and menus here went up twice this year. Restaurants are tired of discounts they didn't agree to. This gives them a story that ends on a gentle ask: try a weekday table.",
+   risk:"Owners may not want to share numbers. Use ranges, and let them approve every figure before it goes out."},
+  {name:"Bengaluru Dined 2026", line:"The city's year, from Dineout's own bookings",
+   what:"A Bengaluru cut of Swiggy's year-end report, with the human details: the most re-booked place, the latest booking, the biggest table. It opens where Swiggy did: Koramangala, 2014, 25 restaurants.",
+   why:"Bengaluru seated 4.5 million Dineout diners in 2025, more than any city. Nobody else has this data, and city-pride numbers are what people send each other.",
+   risk:"Data sign-off and privacy. Counts only, nobody named without consent."},
+  {name:"Deal in the comments", line:"Story in the reel, offer in a pinned comment",
+   what:"Offers leave the script. A pinned comment carries the booking link and any offer, with a tracked link per reel.",
+   why:"Offer-led reels get 42K against 72K for everything else. Restaurants are also tired of discounts they didn't agree to, so this is kinder all round.",
+   risk:"A paying partner may want the offer said out loud. Show them the reach numbers."}
+];
+
+
+
+/* ------------------------- helpers ------------------------- */
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* links */
+[["link-doc","doc"],["link-drive","drive"]].forEach(([id,k])=>{
+  const a = document.getElementById(id);
+  if (LINKS[k]) { a.href = LINKS[k]; a.target="_blank"; a.rel="noopener"; a.removeAttribute("aria-disabled"); }
+  else { a.title = "Link coming soon"; }
+});
+
+/* the notes switch: both switches stay in sync, and the choice is remembered */
+function setNotes(on){
+  document.body.classList.toggle("notes-on", on);
+  $$("[data-notes]").forEach(s=>{
+    s.setAttribute("aria-checked", on);
+    const l = s.querySelector("span:last-child");
+    if (s.classList.contains("big")) l.textContent = on ? "Hide my notes" : "Show my notes";
+  });
+  try{ localStorage.setItem("notes", on ? "1" : "0"); }catch(e){}
+  requestAnimationFrame(layoutNotes);
+}
+$$("[data-notes]").forEach(s=>s.addEventListener("click",()=>setNotes(!document.body.classList.contains("notes-on"))));
+/* notes start off on every visit */
+
+/* margin notes sit beside the line they explain, nudged down so they never overlap */
+function layoutNotes(){
+  const notes = $$(".r > .n");
+  notes.forEach(n=>n.style.top = "0px");
+  if (!document.body.classList.contains("notes-on") || innerWidth < 1061) return;
+  let lastBottom = -Infinity;
+  notes.forEach(n=>{
+    if (!n.offsetParent) return;
+    const r = n.getBoundingClientRect(), top = r.top + scrollY;
+    const shift = Math.max(0, lastBottom + 14 - top);
+    n.style.top = shift + "px";
+    lastBottom = top + shift + r.height;
+  });
+}
+addEventListener("resize", layoutNotes);
+if (document.fonts) document.fonts.ready.then(layoutNotes);
+
+/* scripts: every line visible, each with its margin note */
+$$("[data-script]").forEach(box=>{
+  SCRIPTS[box.dataset.script].forEach((l,i)=>{
+    const r = document.createElement("div"); r.className = "r";
+    const hk = l.hook || (i===0 ? "Hook" : "");
+    r.innerHTML = `<div class="m"><div class="line${hk?" hook":""}"><span class="t">${l.t}${hk?'<span class="hook-tag">'+hk+'</span>':''}</span><div>${l.on?'<span class="os">'+l.on+'</span>':''}<span class="vo">${l.vo}</span></div></div></div>${l.why ? '<aside class="n">'+l.why+'</aside>' : ''}`;
+    box.appendChild(r);
+  });
+});
+
+/* the Má Là recut */
+$$("[data-recut]").forEach(b=>b.addEventListener("click",()=>{
+  const box = b.nextElementSibling, open = b.getAttribute("aria-expanded")==="true";
+  b.setAttribute("aria-expanded", !open); box.hidden = open;
+  b.textContent = open ? "Read the rewritten Má Là script" : "Close the rewritten script";
+  layoutNotes();
+}));
+
+/* tracked changes vs side by side: both columns are built from the tracked doc, so they always match */
+$$("[data-doc]").forEach(d=>{
+  d.closest(".r").classList.add("scr");
+  const build = side=>{
+    const c = document.createElement("div"); c.className = "sbs-col " + side;
+    c.innerHTML = `<b class="sbs-h">${side==="orig" ? "Original" : "My rewrite"}</b>`;
+    $$(".tl", d).forEach(t=>{
+      if (side==="new" && t.classList.contains("gone")) return;
+      const k = t.cloneNode(true); k.classList.remove("gone");
+      $$(side==="orig" ? "ins,.moved,.cm" : "del,.moved,.cm", k).forEach(x=>x.remove());
+      const w = k.querySelector(".who");
+      if (!k.textContent.replace(w ? w.textContent : "", "").trim()) return;
+      c.appendChild(k);
+    });
+    return c;
+  };
+  const box = document.createElement("div"); box.className = "sbs";
+  box.innerHTML = `<h3>${$("h3", d).textContent}</h3><p class="where">${$(".where", d).textContent}</p>`;
+  const g = document.createElement("div"); g.className = "sbs-grid"; g.append(build("orig"), build("new")); box.appendChild(g);
+  const fb = $(".sbs-fb", d); if (fb) box.appendChild(fb);
+  d.after(box);
+});
+$$(".seg button").forEach(b=>b.addEventListener("click",()=>{
+  $$(".seg button").forEach(x=>x.setAttribute("aria-pressed", x===b));
+  $("#a3").classList.toggle("sbs-on", b.dataset.view==="side");
+  layoutNotes();
+}));
+
+/* where you are: the side rail, the thin bar on small screens, and reading times */
+const SECS = ["a1","a2","a3","a4","city","extras","sources"].map(id=>document.getElementById(id));
+const NAMES = {a1:"Answer 1 · The reel", a2:"Answer 2 · The creator", a3:"Answer 3 · Script feedback", a4:"Answer 4 · Videos", city:"Statistics", extras:"Extras", sources:"Sources"};
+const railLinks = $$(".rail a"), railFill = $(".rail-line i"), barFill = $(".bar-prog i"), barNow = $(".bar-now"), rail = $(".rail");
+function track(){
+  const C = window.__course;
+  const n = SECS.length;
+  let cur = C ? C.cur : 0, frac = 0;
+  const sec = cur >= 0 ? SECS[cur] : null;
+  if (sec){ const r = sec.getBoundingClientRect(); const span = Math.max(1, r.height - innerHeight*0.6); frac = Math.min(1, Math.max(0, (innerHeight*0.38 - r.top)/span)); }
+  const p = Math.max(0, Math.min(1, (cur + frac)/n));
+  railFill.style.height = (p*100) + "%";
+  railLinks.forEach((a,i)=>{ a.classList.toggle("done", i < cur); a.classList.toggle("on", i === cur); if (i===cur) a.setAttribute("aria-current","step"); else a.removeAttribute("aria-current"); });
+  rail.classList.toggle("show", cur >= 0);
+  barFill.style.width = (p*100) + "%";
+  barNow.textContent = sec && (scrollY > 200) ? NAMES[sec.id] : "";
+}
+addEventListener("scroll", track, {passive:true}); addEventListener("resize", track); track();
+$$("[data-read]").forEach(el=>{
+  const sec = document.getElementById(el.dataset.read); if (!sec) return;
+  let words = (sec.textContent || "").trim().split(/\s+/).length;
+  if (sec.id === "extras" && typeof BETS !== "undefined") words += BETS.map(b=>[b.name,b.line,b.what,b.why,b.risk].join(" ")).join(" ").split(/\s+/).length;
+  el.textContent = Math.max(1, Math.round(words/220)) + " min read";
+});
+
+/* tally counters and animated bars in the extras */
+function count(el){
+  const end = +el.dataset.count;
+  if (reduce || end === 0){ el.firstChild.nodeValue = end; return; }
+  const t0 = performance.now(), d = 900;
+  (function step(t){ const p = Math.min(1,(t-t0)/d), e = 1-Math.pow(1-p,3); el.firstChild.nodeValue = Math.round(end*e); if (p<1) requestAnimationFrame(step); })(t0);
+}
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  const el = e.target;
+  if (el.dataset.count !== undefined) count(el);
+  if (el.id === "chart") $$(".fill", el).forEach(f=>f.style.width = f.dataset.w+"%");
+  io.unobserve(el);
+}),{threshold:.35});
+$$("[data-count]").forEach(el=>io.observe(el));
+
+/* slips in the extras */
+$$(".why").forEach(b=>b.addEventListener("click",()=>{
+  const s = document.getElementById(b.getAttribute("aria-controls"));
+  const open = b.getAttribute("aria-expanded")==="true";
+  b.setAttribute("aria-expanded", !open); s.hidden = open;
+}));
+
+/* emoji slider */
+const numb = $("#numb");
+if (numb){
+  const out = numb.closest(".after").querySelector(".game-out");
+  const says = ["barely a tingle","a polite tingle","noticeable","getting there","proper tingle","half your face","most of your face","you're talking funny","send help","you can't feel your face","you've become one with the peppercorn"];
+  numb.addEventListener("input", ()=>{ out.textContent = says[numb.value]; });
+  numb.addEventListener("change", ()=>{ out.textContent = `You said ${numb.value}: ${says[numb.value]}. On Instagram you'd now see the city's average.`; });
+}
+
+/* quiz */
+$$(".quiz").forEach(q=>{
+  const out = q.closest(".after").querySelector(".game-out");
+  $$("button", q).forEach(b=>b.addEventListener("click",()=>{
+    $$("button", q).forEach(x=>x.setAttribute("aria-pressed", x===b));
+    out.textContent = b.dataset.q==="poll" ? "Noted. On the real Story, everyone who votes sees how the city split." : (b.dataset.q==="yes" ? "Right. On the real Story, the answer goes up the next day." : "Not this time. On the real Story, the answer goes up the next day, so people come back.");
+  }));
+});
+
+/* videos */
+$$("[data-video-slot]").forEach(slot=>{
+  const src = VIDEOS[+slot.dataset.videoSlot];
+  if (!src){ slot.innerHTML = `<div class="empty"><span class="rec">On Google Drive</span><span class="hand">Watch it on Google Drive, using the Videos link at the top of the page.</span></div>`; return; }
+  const drive = src.match(/drive\.google\.com\/file\/d\/([^/]+)/);
+  slot.innerHTML = drive
+    ? `<iframe src="https://drive.google.com/file/d/${drive[1]}/preview" allow="autoplay; fullscreen" allowfullscreen title="Video"></iframe>`
+    : `<video src="${src}" controls playsinline preload="metadata"></video>`;
+});
+
+/* photo slots: official Instagram embeds from PHOTOS */
+$$("[data-photo]").forEach(el=>{ const u = PHOTOS[el.dataset.photo]; if (!u){ el.remove(); return; } el.classList.add("embed"); el.dataset.ig = u.split("?")[0]; });
+/* embeds: the official Instagram / TikTok / YouTube players, loaded only when needed */
+const loaded = {};
+function loadScript(src){ if (loaded[src]) return loaded[src]; return loaded[src] = new Promise(r=>{ const sc=document.createElement("script"); sc.async=true; sc.src=src; sc.onload=()=>r(true); sc.onerror=()=>r(false); document.body.appendChild(sc); }); }
+function fallback(el, url){
+  el.innerHTML = `<a class="embed-fallback" href="${url}" target="_blank" rel="noopener"><span class="play-ico">▶</span><b>${el.dataset.label}</b><span>Watch on ${url.includes("tiktok")?"TikTok":"Instagram"}</span></a>`;
+}
+function mountEmbed(el){
+  if (el.dataset.done) return; el.dataset.done = 1;
+  if (el.dataset.ig){
+    const url = el.dataset.ig; fallback(el, url);
+    const bq = document.createElement("blockquote");
+    bq.className="instagram-media"; bq.setAttribute("data-instgrm-permalink", url+"?utm_source=ig_embed"); bq.setAttribute("data-instgrm-version","14");
+    loadScript("https://www.instagram.com/embed.js").then(ok=>{ if (ok && window.instgrm){ el.innerHTML=""; el.appendChild(bq); window.instgrm.Embeds.process(); } });
+  }
+  if (el.dataset.tt){
+    const url = `https://www.tiktok.com/@${el.dataset.user}/video/${el.dataset.tt}`; fallback(el, url);
+    const bq = document.createElement("blockquote");
+    bq.className="tiktok-embed"; bq.setAttribute("cite",url); bq.setAttribute("data-video-id",el.dataset.tt);
+    bq.innerHTML = `<section><a href="${url}" target="_blank" rel="noopener">${el.dataset.label}</a></section>`;
+    const holder=document.createElement("div"); holder.style.display="none"; holder.appendChild(bq); el.appendChild(holder);
+    loadScript("https://www.tiktok.com/embed.js").then(ok=>{ if (!ok){ holder.remove(); return; } const f=el.querySelector(".embed-fallback"); if (f) f.remove(); holder.style.display=""; });
+  }
+}
+const eio = new IntersectionObserver(es=>es.forEach(e=>{ if (e.isIntersecting){ eio.unobserve(e.target); mountEmbed(e.target); } }),{rootMargin:"300px"});
+$$(".embed").forEach(el=>{ if (el.closest("details")) return; eio.observe(el); });
+$$("details[data-receipts]").forEach(d=>d.addEventListener("toggle",()=>{ if (d.open) $$(".embed", d).forEach(mountEmbed); setTimeout(layoutNotes,50); }));
+
+/* youtube: a click-to-play poster, so nothing loads from YouTube until someone asks */
+$$("[data-yt]").forEach(el=>{
+  const id = el.dataset.yt;
+  el.innerHTML = `<button style="background-image:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.7)),url(https://i.ytimg.com/vi/${id}/hqdefault.jpg)"><span style="font-size:50px; color:var(--marker)">▶</span>${el.dataset.title}</button>`;
+  el.querySelector("button").addEventListener("click",()=>{
+    el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${el.dataset.title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
+});
+
+/* extras */
+const gate = $(".open-extras"), extras = $("#extras-body");
+let extrasBuilt = false;
+gate.addEventListener("click",()=>{
+  const open = gate.getAttribute("aria-expanded")==="true";
+  gate.setAttribute("aria-expanded", !open); extras.hidden = open;
+  gate.querySelector(".lbl").textContent = open ? "Open the extras" : "Close the extras";
+  if (!open && !extrasBuilt){ extrasBuilt = true; buildBets(); }
+});
+$$("a[data-bet]").forEach(a=>a.addEventListener("click",()=>{
+  if (extras.hidden) gate.click();
+  setTimeout(()=>{ const b = $$(".bet")[+a.dataset.bet]; if (b && b.getAttribute("aria-expanded")!=="true") b.click(); }, 60);
+}));
+
+/* chart */
+function buildChart(){
+  const c = $("#chart"), max = 140;
+  const feed = CHART.find(x=>x.feed).v;
+  CHART.forEach(d=>{
+    const row = document.createElement("div");
+    row.className = "bar-row" + (d.v < feed ? " below" : "");
+    row.innerHTML = `<span class="lab">${d.k}</span><span class="track"><span class="fill" data-w="${d.v/max*100}"></span></span><span class="val">${d.v}K</span><span class="n">${d.n}</span>`;
+    if (d.feed){ row.querySelector(".fill").style.background = "var(--chilli)"; }
+    c.appendChild(row);
+  });
+  const line = document.createElement("div"); line.className = "median-line";
+  line.innerHTML = "<span>all reels, 67K</span>";
+  c.appendChild(line);
+  const place = ()=>{ const tr = $(".track", c); const r = tr.getBoundingClientRect(), cr = c.getBoundingClientRect();
+    line.style.left = (r.left - cr.left + r.width*feed/max) + "px"; };
+  place(); addEventListener("resize", place);
+  io.observe(c);
+}
+
+/* bets */
+function buildBets(){
+  const wrap = $(".bets"), detail = $("#bet-detail");
+  BETS.forEach((b,i)=>{
+    const el = document.createElement("button");
+    el.className = "bet"; el.setAttribute("aria-expanded","false"); el.setAttribute("aria-controls","bet-detail");
+    el.innerHTML = `${b.fav?'<span class="fav">I\'d start here</span>':''}<b>${b.name}</b><span>${b.line}</span>`;
+    el.addEventListener("click",()=>{
+      const open = el.getAttribute("aria-expanded")==="true";
+      $$(".bet", wrap).forEach(x=>x.setAttribute("aria-expanded","false"));
+      if (open){ detail.hidden = true; return; }
+      el.setAttribute("aria-expanded","true");
+      detail.innerHTML = `<h4>${b.name}</h4><dl><dt>What it is</dt><dd>${b.what}</dd><dt>Why it'd work</dt><dd>${b.why}</dd><dt>What could go wrong</dt><dd>${b.risk}</dd></dl>`;
+      detail.hidden = false;
+      detail.scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"nearest"});
+    });
+    wrap.appendChild(el);
+  });
+}
+
+
+
+
+/* small things */
+const pour = document.querySelector(".pour");
+if (pour){ const pio = new IntersectionObserver(es=>es.forEach(e=>{ if (e.isIntersecting){ pour.classList.add("poured"); pio.disconnect(); } }),{threshold:1}); pio.observe(pour); }
+console.log("%cHello, fellow source-reader.", "font:600 15px Georgia,serif");
+console.log("No frameworks, no build step, one HTML file. The egg in the switch fries when you turn my notes on. If you got this far, I'd love to hear what you'd change. Rrit");
+
+/* ---------- motion ---------- */
+{
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js-motion");
+  /* line drawings: normalise every path so they can sketch themselves */
+  $$(".a-head .art path").forEach(p=>p.setAttribute("pathLength","1"));
+  /* sections */
+  const secIO = new IntersectionObserver(es=>es.forEach(e=>{ if (e.isIntersecting){ e.target.classList.add("arrived"); secIO.unobserve(e.target); } }),{rootMargin:"0px 0px -18% 0px"});
+  $$(".answer").forEach(a=>secIO.observe(a));
+  /* blocks inside sections rise in, a few at a time */
+  const blocks = $$(".answer .wrap > *:not(.a-head), .city-card, .extras section");
+  blocks.forEach(b=>b.classList.add("rv"));
+  let relay;
+  const rvIO = new IntersectionObserver(es=>{
+    const hits = es.filter(e=>e.isIntersecting);
+    hits.forEach((e,i)=>{ e.target.style.transitionDelay = (calm?0:Math.min(i,4)*90)+"ms"; e.target.classList.add("in"); rvIO.unobserve(e.target); });
+    if (hits.length){ clearTimeout(relay); relay = setTimeout(()=>{ if (typeof layoutNotes==="function") layoutNotes(); }, 900); }
+  },{rootMargin:"0px 0px -8% 0px"});
+  blocks.forEach(b=>rvIO.observe(b));
+  /* red pen */
+  $$(".doc").forEach(d=>{
+    $$("del", d).forEach((x,i)=>x.style.transitionDelay = (calm?0:Math.min(i*110, 1800))+"ms");
+    const nd = $$("del", d).length;
+    $$("ins", d).forEach((x,i)=>x.style.transitionDelay = (calm?0:Math.min(nd*110, 1800)+200+Math.min(i*90,900))+"ms");
+  });
+  const inkIO = new IntersectionObserver(es=>es.forEach(e=>{ if (e.isIntersecting){ e.target.classList.add("inked"); inkIO.unobserve(e.target); } }),{rootMargin:"0px 0px -25% 0px"});
+  $$(".doc").forEach(d=>inkIO.observe(d));
+  /* city numbers count up */
+  const numIO = new IntersectionObserver(es=>es.forEach(e=>{
+    if (!e.isIntersecting) return; numIO.unobserve(e.target);
+    const el = e.target, txt = el.textContent.trim(), m = txt.match(/^([\d.]+)(.*)$/);
+    if (!m || calm) return;
+    const end = parseFloat(m[1]), dec = (m[1].split(".")[1]||"").length, rest = m[2], t0 = performance.now(), d = 1100;
+    (function step(t){ const p = Math.min(1,(t-t0)/d), v = end*(1-Math.pow(1-p,3)); el.textContent = v.toFixed(dec)+rest; if (p<1) requestAnimationFrame(step); else el.textContent = txt; })(t0);
+  }),{threshold:.6});
+  $$(".city-card .big-num").forEach(n=>numIO.observe(n));
+}
+
+/* phone supers: loop the on-screen text */
+$$(".phone[data-supers]").forEach(ph=>{
+  let list=[]; try{ list=JSON.parse(ph.dataset.supers); }catch(e){}
+  const el=ph.querySelector(".super"); if(!el||!list.length) return;
+  let i=0; const show=()=>{ el.classList.remove("on"); void el.offsetWidth; el.textContent=list[i%list.length]; el.classList.add("on"); i++; };
+  show(); setInterval(show, 2400);
+});
+
+
+
+if (document.getElementById("chart")) buildChart();
+/* courses: one answer at a time, served in order */
+(function(){
+  const SEQ = ["a1","a2","a3","a4","city","extras","sources"];
+  const LABEL = {a1:["Answer 1","A 2026 restaurant reel","Má Là Kitchen, with BuCo. as a café pick"], a2:["Answer 2","Favourite international food creator","Lisa Nguyen, with Vittles and Cake Zine"], a3:["Answer 3","Feedback on voiceover scripts","Izumi and Dumpling Project, as tracked changes"], a4:["Answer 4","Video clips","A food myth, five bars, and Karnataka coffee"], city:["Then","Statistics guiding my answers","Six stats, and what each one backs"], extras:["Then","Extra helpings","Optional: eight ideas for Dineout Bengaluru"], sources:["Last","Sources","Every link behind the answers"]};
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const els = SEQ.map(id=>document.getElementById(id));
+  const body = document.getElementById("extras-body");
+  const cover = document.querySelector("header.open");
+  const bowl = '<svg viewBox="0 0 54 44" aria-hidden="true"><path d="M4 22h46c0 12-10 19-23 19S4 34 4 22z"/><path class="noods" d="M9 22c3-4 6 4 9 0s6 4 9 0 6 4 9 0 6 4 9 0"/><g class="sticks"><path d="M30 3l13 17M36 1l13 17"/></g></svg>';
+  let cur = -1;
+  const startHost = document.querySelector(".cover-start");
+  if (startHost){ const L = LABEL.a1; startHost.innerHTML = '<button class="course-next" type="button" data-go="a1">'+bowl+'<span><span class="eb">Start · '+L[0]+'</span><b>'+L[1]+'</b><i>'+L[2]+'</i></span><span class="go">Serve it →</span></button>'; }
+  els.forEach((el,i)=>{
+    if (!el) return;
+    const nav = document.createElement("div"); nav.className = "course-nav";
+    const nx = SEQ[i+1], pv = SEQ[i-1];
+    let h = "";
+    if (nx){ const L = LABEL[nx]; h += '<button class="course-next" type="button" data-go="'+nx+'">'+bowl+'<span><span class="eb">Next · '+L[0]+'</span><b>'+L[1]+'</b><i>'+L[2]+'</i></span><span class="go">Serve it →</span></button>'; }
+    if (pv){ h += '<div><button class="course-back" type="button" data-go="'+pv+'">← Back to '+LABEL[pv][1].replace(/^Statistics guiding my answers$/,"Statistics")+'</button></div>'; }
+    else { h += '<div><button class="course-back" type="button" data-go="contents">← Back to contents</button></div>'; }
+    nav.innerHTML = h;
+    let host = el.id === "extras" ? (body || el) : (el.querySelector(":scope > .wrap") || el);
+    if (el.id === "city"){ const w = document.createElement("div"); w.className = "wrap"; el.appendChild(w); host = w; }
+    if (el.id === "extras"){ const w = el.querySelector(".wrap"); if (w && pv){ const d = document.createElement("div"); d.innerHTML = '<button class="course-back" type="button" data-go="'+pv+'">← Back to Statistics</button>'; w.appendChild(d); } if (nx && body){ const w2 = document.createElement("div"); w2.className = "wrap"; const n2 = document.createElement("div"); n2.className = "course-nav"; const L = LABEL[nx]; n2.innerHTML = '<button class="course-next" type="button" data-go="'+nx+'">'+bowl+'<span><span class="eb">Next · '+L[0]+'</span><b>'+L[1]+'</b><i>'+L[2]+'</i></span><span class="go">Serve it →</span></button>'; w2.appendChild(n2); body.appendChild(w2); } }
+    else host.appendChild(nav);
+  });
+  function show(i, opts){
+    opts = opts || {};
+    if (i < -1 || i >= els.length) return;
+    cur = i;
+    els.forEach((el,k)=>{ if (!el) return; el.classList.toggle("course-off", k !== i); });
+    if (body){ const extrasOn = SEQ[i] === "extras"; if (!extrasOn) body.classList.add("course-off"); else body.classList.remove("course-off"); }
+    if (cover) cover.classList.toggle("course-off", i !== -1);
+    const foot = document.querySelector("body > footer, footer.end"); if (foot) foot.classList.toggle("course-off", i === -1);
+    const el = i === -1 ? cover : els[i];
+    if (typeof layoutNotes === "function") requestAnimationFrame(layoutNotes);
+    if (!opts.quiet){ el.classList.remove("course-in"); void el.offsetWidth; if (!calm) el.classList.add("course-in"); }
+    if (opts.scroll !== false){ const y = i === -1 ? 0 : el.getBoundingClientRect().top + scrollY - 70; scrollTo({top: Math.max(0,y), behavior: "instant"}); }
+    try{ history.replaceState(null, "", i === -1 ? location.pathname + location.search : "#" + SEQ[i]); }catch(e){}
+    dispatchEvent(new Event("scroll"));
+  }
+  function indexFor(target){
+    if (!target) return -1;
+    for (let k=0;k<els.length;k++){ if (els[k] && (els[k] === target || els[k].contains(target))) return k; }
+    if (body && body.contains(target)) return SEQ.indexOf("extras");
+    return -1;
+  }
+  document.addEventListener("click", e=>{
+    const b = e.target.closest("[data-go]");
+    if (b){ e.preventDefault(); show(SEQ.indexOf(b.dataset.go)); return; }
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const hsh = a.getAttribute("href"); if (hsh.length < 2) return;
+    let t; try{ t = document.querySelector(hsh); }catch(err){ return; }
+    const k = indexFor(t); if (k < 0) return;
+    e.preventDefault();
+    if (SEQ[k] === "extras" && body && body.hidden){ const ob = document.querySelector(".open-extras"); if (ob) ob.click(); }
+    if (els.indexOf(t) >= 0){ show(k); return; }
+    show(k, {scroll:false});
+    requestAnimationFrame(()=>{ const y = t.getBoundingClientRect().top + scrollY - 80; scrollTo({top:y, behavior: calm ? "auto" : "smooth"}); });
+  }, true);
+  window.__course = { get cur(){ return cur; }, els, SEQ, show };
+  const start = indexFor(location.hash.length > 1 ? (()=>{ try{ return document.querySelector(location.hash); }catch(e){ return null; } })() : null);
+  show(start, {quiet:true, scroll: start >= 0, instant:true});
+  window.__course = { get cur(){ return cur; }, els, SEQ, show };
+})();
+</script>
+</body>
+</html>
